@@ -34,6 +34,138 @@ export function classifyClient(bookingsCount, ordersCount) {
   return "new";
 }
 
+// Walk-in customers are only known by the name and phone captured on their
+// orders/bookings — they have no ClientAccount. Group them by phone so one
+// person's clinic and store history stays together.
+const money2 = (n) => Math.round((Number(n) + Number.EPSILON) * 100) / 100;
+
+export function walkInKey(name, phone) {
+  const digits = String(phone ?? "").replace(/\D/g, "");
+  if (digits.length >= 7) return `p:${digits.slice(-15)}`;
+  const normalizedName = String(name ?? "").trim().toLowerCase().replace(/\s+/g, "-");
+  return normalizedName ? `n:${normalizedName}` : "";
+}
+
+async function buildWalkInClients() {
+  const [orders, bookings, payments] = await Promise.all([
+    prisma.order.findMany({
+      where: { clientId: null },
+      orderBy: { createdAt: "desc" },
+      select: {
+        id: true, customerName: true, phone: true, email: true, total: true,
+        status: true, paymentStatus: true, paymentMethod: true, source: true,
+        items: true, createdAt: true,
+      },
+    }),
+    prisma.booking.findMany({
+      where: { clientId: null },
+      orderBy: { createdAt: "desc" },
+      select: {
+        id: true, ownerName: true, phone: true, email: true, petName: true,
+        date: true, time: true, status: true, createdAt: true,
+      },
+    }),
+    prisma.payment.findMany({
+      where: { clientId: null, kind: { in: ["order", "visit"] } },
+      select: {
+        id: true, orderId: true, bookingId: true, amount: true, status: true,
+        date: true, title: true, method: true, createdAt: true,
+      },
+    }),
+  ]);
+
+  const groups = new Map();
+  const ensure = (key) => {
+    if (!groups.has(key)) {
+      groups.set(key, {
+        key,
+        fullName: "", phone: "", email: "",
+        nameAt: 0, phoneAt: 0, emailAt: 0,
+        orders: [], bookings: [], payments: [],
+        pets: new Set(),
+        lastActivity: null,
+      });
+    }
+    return groups.get(key);
+  };
+  const touch = (group, date) => {
+    const at = new Date(date ?? 0).getTime();
+    if (Number.isFinite(at) && (!group.lastActivity || at > group.lastActivity)) {
+      group.lastActivity = at;
+    }
+    return at;
+  };
+  const setField = (group, target, atKey, value, at) => {
+    if (value && at >= group[atKey]) {
+      group[target] = value;
+      group[atKey] = at;
+    }
+  };
+
+  for (const order of orders) {
+    const key = walkInKey(order.customerName, order.phone);
+    if (!key) continue;
+    const group = ensure(key);
+    const at = touch(group, order.createdAt);
+    setField(group, "fullName", "nameAt", order.customerName, at);
+    setField(group, "phone", "phoneAt", order.phone, at);
+    setField(group, "email", "emailAt", order.email, at);
+    group.orders.push(order);
+  }
+  for (const booking of bookings) {
+    const key = walkInKey(booking.ownerName, booking.phone);
+    if (!key) continue;
+    const group = ensure(key);
+    const at = touch(group, booking.createdAt);
+    setField(group, "fullName", "nameAt", booking.ownerName, at);
+    setField(group, "phone", "phoneAt", booking.phone, at);
+    setField(group, "email", "emailAt", booking.email, at);
+    if (booking.petName) group.pets.add(booking.petName);
+    group.bookings.push(booking);
+  }
+
+  const orderOwners = new Map();
+  const bookingOwners = new Map();
+  for (const group of groups.values()) {
+    for (const order of group.orders) orderOwners.set(order.id, group.key);
+    for (const booking of group.bookings) bookingOwners.set(booking.id, group.key);
+  }
+  for (const payment of payments) {
+    const key = orderOwners.get(payment.orderId) ?? bookingOwners.get(payment.bookingId);
+    if (!key) continue;
+    const group = groups.get(key);
+    touch(group, payment.createdAt);
+    group.payments.push(payment);
+  }
+
+  return [...groups.values()]
+    .map((group) => {
+      const paid = group.payments
+        .filter((p) => p.status === "paid")
+        .reduce((sum, p) => sum + Number(p.amount ?? 0), 0);
+      const outstanding = group.payments
+        .filter((p) => p.status !== "paid")
+        .reduce((sum, p) => sum + Number(p.amount ?? 0), 0);
+      return {
+        id: `walk-${group.key}`,
+        key: group.key,
+        fullName: group.fullName || "—",
+        phone: group.phone,
+        email: group.email,
+        petsCount: group.pets.size,
+        bookingsCount: group.bookings.length,
+        ordersCount: group.orders.length,
+        totalPaid: money2(paid),
+        outstanding: money2(outstanding),
+        lastActivity: group.lastActivity ? new Date(group.lastActivity).toISOString() : null,
+        orders: group.orders,
+        bookings: group.bookings,
+        payments: group.payments,
+      };
+    })
+    .sort((a, b) => String(b.lastActivity ?? "").localeCompare(String(a.lastActivity ?? "")));
+}
+
 async function activityMap(model, ids) {
   if (ids.length === 0) return new Map();
   const rows = await prisma[model].groupBy({
@@ -173,6 +305,41 @@ router.get("/", authenticateUser, requirePayrollOrAdmin, async (req, res) => {
   } catch (e) {
     log.error({ err: e }, "failed to load clients");
     res.status(500).json({ error: "Failed to load clients" });
+  }
+});
+
+// Walk-in (clinic-only) customers — must stay above /:id.
+router.get("/walk-ins", authenticateUser, requirePayrollOrAdmin, async (req, res) => {
+  try {
+    const all = await buildWalkInClients();
+    const q = String(req.query.q ?? "").trim().toLowerCase();
+    const filtered = q
+      ? all.filter((c) =>
+          [c.fullName, c.phone, c.email].some((value) =>
+            String(value ?? "").toLowerCase().includes(q),
+          ),
+        )
+      : all;
+    const p = parsePagination(req.query);
+    const rows = filtered
+      .slice(p.skip, p.skip + p.limit)
+      .map(({ orders, bookings, payments, ...summary }) => summary);
+    res.json(paginatedResponse(rows, filtered.length, p));
+  } catch (e) {
+    log.error({ err: e }, "failed to load walk-in clients");
+    res.status(500).json({ error: "Failed to load walk-in clients" });
+  }
+});
+
+router.get("/walk-ins/:key", authenticateUser, requirePayrollOrAdmin, async (req, res) => {
+  const key = String(req.params.key ?? "");
+  try {
+    const found = (await buildWalkInClients()).find((c) => c.key === key);
+    if (!found) return res.status(404).json({ error: "Client not found" });
+    res.json(found);
+  } catch (e) {
+    log.error({ err: e }, "failed to load walk-in client");
+    res.status(500).json({ error: "Failed to load walk-in client" });
   }
 });
 

@@ -5,7 +5,7 @@ import {
   settlePaymentSchema,
   updatePaymentSchema,
 } from "../../src/schemas/payments.js";
-import { classifyClient } from "../../src/routes/clients.js";
+import { classifyClient, walkInKey } from "../../src/routes/clients.js";
 import { createClientSchema } from "../../src/schemas/clients.js";
 
 describe("Payment visit-request schemas", () => {
@@ -136,5 +136,11 @@ describe("Client classification", () => {
     expect(classifyClient(0, 2)).toBe("store");
     expect(classifyClient(3, 1)).toBe("both");
     expect(classifyClient(0, 0)).toBe("new");
+  });
+
+  it("groups walk-ins by phone, falling back to name", () => {
+    expect(walkInKey("Mona", "010-123-4567")).toBe(walkInKey("Mona A.", "010 123 4567"));
+    expect(walkInKey("No Phone", "")).toBe("n:no-phone");
+    expect(walkInKey("", "")).toBe("");
   });
 });

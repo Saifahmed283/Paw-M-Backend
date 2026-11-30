@@ -88,15 +88,17 @@ router.post("/", optionalClientOrStaff, validate(createOrderSchema), async (req,
         ) {
           throw Object.assign(new Error("Cash received must match the order total."), { status: 400 });
         }
-        // The ONLY trusted paid-at-checkout path: staff + POS + cash + exact
-        // tendered amount. Every other order starts unpaid and is settled later
-        // by confirm-cash or transfer approval.
+        // Trusted paid-at-checkout paths: staff + POS + cash with the exact
+        // tender, or staff + POS + Fawry/InstaPay settled at the till. Store
+        // orders stay unpaid until cash confirmation or admin transfer approval.
         const posCashConfirmed = isPos &&
           paymentMethod === "cash" &&
           body.cashReceived === true &&
           Math.abs(Number(body.cashReceivedAmount ?? 0) - total) <= 0.01;
+        const posProofSettled = isPos && PROOF_PAYMENT_METHODS.has(paymentMethod);
+        const settledAtTill = posCashConfirmed || posProofSettled;
         const now = new Date();
-        const paymentStatus = posCashConfirmed ? "paid" : "unpaid";
+        const paymentStatus = settledAtTill ? "paid" : "unpaid";
 
         const order = await tx.order.create({
           data: {
@@ -108,12 +110,13 @@ router.post("/", optionalClientOrStaff, validate(createOrderSchema), async (req,
             address: body.address,
             items: lines,
             total,
-            // Paying at the counter settles the money, but the sale still needs
-            // a deliberate staff confirmation before it becomes confirmed.
-            status: "pending",
+            // Anything settled at the POS till is already done — no second
+            // "confirm" / "mark done" pass in the dashboard. Store orders still
+            // start pending and follow the normal review flow.
+            status: settledAtTill ? "completed" : "pending",
             paymentMethod,
             paymentStatus,
-            paidAt: posCashConfirmed ? now : null,
+            paidAt: settledAtTill ? now : null,
             paymentRef: "",
             proofImage: "",
             source: isPos ? "pos" : "store",
@@ -170,10 +173,10 @@ router.post("/", optionalClientOrStaff, validate(createOrderSchema), async (req,
           },
         });
 
-        // Bank/outlet payments are not settled at checkout. Queue them for
-        // review immediately: the cashier's "Settle bill" points staff at the
-        // verification queue, which must contain the sale they just rung up.
-        // A later customer proof submission supersedes this placeholder row.
+        // Store Fawry/InstaPay orders enter the admin queue labelled as online
+        // store orders until an admin verifies them. The same methods rung up
+        // by POS staff are settled at the till, so they get an approved audit
+        // row instead of sitting in the queue.
         if (PROOF_PAYMENT_METHODS.has(paymentMethod)) {
           await tx.paymentVerification.create({
             data: {
@@ -181,10 +184,13 @@ router.post("/", optionalClientOrStaff, validate(createOrderSchema), async (req,
               paymentId: payment.id,
               method: paymentMethod,
               amount: total,
-              source: isPos ? "pos_transfer" : "store_transfer",
-              decision: "submitted",
-              note: isPos
-                ? "POS sale awaiting bank-statement verification"
+              source: posProofSettled ? "pos_transfer" : "store_transfer",
+              decision: posProofSettled ? "approved" : "submitted",
+              ...(posProofSettled
+                ? { reviewerId: req.user.id, reviewedAt: now, createdAt: now }
+                : {}),
+              note: posProofSettled
+                ? "POS payment settled at till"
                 : "Store order awaiting bank-statement verification",
             },
           });
@@ -195,7 +201,14 @@ router.post("/", optionalClientOrStaff, validate(createOrderSchema), async (req,
       { timeout: 15000 }
     );
     if (created.paymentStatus === "paid") {
-      logAudit("cash_received_pos", created.id, `POS cash EGP ${created.total} received by staff #${req.user.id}`);
+      const cash = created.paymentMethod === "cash";
+      logAudit(
+        cash ? "cash_received_pos" : "pos_transfer_settled",
+        created.id,
+        cash
+          ? `POS cash EGP ${created.total} received by staff #${req.user.id}`
+          : `POS ${created.paymentMethod} EGP ${created.total} settled by staff #${req.user.id}`,
+      );
     }
     createBroadcastNotification(prisma, {
       type: "order",
@@ -204,7 +217,7 @@ router.post("/", optionalClientOrStaff, validate(createOrderSchema), async (req,
       data: { orderId: created.id },
     }).catch(() => {});
 
-    // Order-placed mail never claims payment was received: every checkout is
+    // Order-placed mail never claims payment was received: a store checkout is
     // pending until cash is confirmed or a transfer is verified.
     if (created.email) {
       import("../lib/email.js").then(async ({ sendMail, buildOrderPlacedEmail }) => {

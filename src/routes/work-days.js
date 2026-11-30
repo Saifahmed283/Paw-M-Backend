@@ -379,6 +379,84 @@ router.get("/", authenticateUser, requireStaff, async (req, res) => {
   }
 });
 
+// Consolidated rows for the "export all days" workday report. Registered
+// before /:date so the literal path is not captured as a date parameter.
+router.get("/export", authenticateUser, requireStaff, async (req, res) => {
+  try {
+    const isFullAccess = req.user.role !== "staff";
+    const employeeId = isFullAccess ? null : await resolveEmployeeId(req.user.id);
+    const [bookings, allOrders, allPayments, allSessions, adminUsers] = await Promise.all([
+      prisma.booking.findMany({
+        select: { id: true, date: true, ownerName: true, phone: true, petName: true, time: true, status: true },
+      }),
+      prisma.order.findMany({
+        select: {
+          id: true, createdAt: true, customerName: true, phone: true, total: true,
+          status: true, paymentStatus: true, paymentMethod: true, source: true,
+        },
+      }),
+      prisma.payment.findMany({
+        select: {
+          id: true, date: true, title: true, amount: true, status: true, method: true,
+          kind: true, requestedBy: true, createdAt: true, orderId: true,
+        },
+      }),
+      prisma.workSession.findMany({
+        select: { id: true, date: true, employeeId: true, startedAt: true, endedAt: true },
+        orderBy: { startedAt: "desc" },
+      }),
+      prisma.adminUser.findMany({ select: { id: true, username: true, employeeId: true } }),
+    ]);
+
+    let orders = allOrders;
+    let payments = allPayments;
+    if (!isFullAccess) {
+      const scoped = scopedIdsForEmployee({
+        orders: allOrders,
+        payments: allPayments,
+        sessions: allSessions,
+        employeeId,
+        adminUsers,
+      });
+      orders = allOrders.filter((order) => scoped.orderIds.has(order.id));
+      payments = allPayments.filter((payment) => scoped.paymentIds.has(payment.id));
+    }
+
+    const days = new Map();
+    const forDay = (day) => {
+      if (!days.has(day)) {
+        days.set(day, { date: day, bookings: [], orders: [], payments: [] });
+      }
+      return days.get(day);
+    };
+    for (const booking of isFullAccess ? bookings : []) {
+      forDay(booking.date).bookings.push(booking);
+    }
+    for (const order of orders) {
+      forDay(todayStr(new Date(order.createdAt))).orders.push(order);
+    }
+    for (const payment of payments) {
+      forDay(payment.date).payments.push(payment);
+    }
+
+    const list = [...days.values()]
+      .map((entry) => ({
+        ...entry,
+        revenue: round2(
+          entry.orders.filter((o) => o.status !== "cancelled").reduce((sum, o) => sum + o.total, 0),
+        ),
+        paymentsTotal: round2(
+          entry.payments.filter((p) => p.status === "paid").reduce((sum, p) => sum + p.amount, 0),
+        ),
+      }))
+      .sort((a, b) => b.date.localeCompare(a.date));
+    res.json(list);
+  } catch (err) {
+    log.error({ err }, "failed to export workdays");
+    res.status(500).json({ error: "Failed to export workdays" });
+  }
+});
+
 router.get("/:date", authenticateUser, requireStaff, async (req, res) => {
   const day = String(req.params.date ?? "");
   if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) {

@@ -335,8 +335,8 @@ describe("Cash drawer reconciliation", () => {
   });
 });
 
-describe("Proof orders enter the verification queue", () => {
-  it("queues a POS bank-transfer sale at checkout so the queue is not empty", async () => {
+describe("Proof orders settle at POS or enter the verification queue", () => {
+  it("settles a POS bank-transfer sale at checkout without queuing it", async () => {
     vi.mocked(createOrderTransactional).mockResolvedValue({
       total: 250,
       lines: [{ id: "p1", qty: 1, price: 250, name: "Grooming" }],
@@ -355,14 +355,43 @@ describe("Proof orders enter the verification queue", () => {
     });
 
     expect(res.status).toBe(201);
-    expect(res.body.paymentStatus).toBe("unpaid");
-    const queued = mockPrisma.paymentVerification.create.mock.calls.at(-1)[0].data;
-    expect(queued).toMatchObject({
+    const data = mockPrisma.order.create.mock.calls[0][0].data;
+    expect(data).toMatchObject({ paymentStatus: "paid", status: "completed", source: "pos" });
+    expect(data.paidAt).toBeInstanceOf(Date);
+    const settled = mockPrisma.paymentVerification.create.mock.calls.at(-1)[0].data;
+    expect(settled).toMatchObject({
       orderId: "ORD-1",
       paymentId: "PAY-POS-1",
       method: "instapay",
-      decision: "submitted",
+      decision: "approved",
       source: "pos_transfer",
+    });
+  });
+
+  it("queues a store bank-transfer order until an admin verifies it", async () => {
+    vi.mocked(createOrderTransactional).mockResolvedValue({
+      total: 250,
+      lines: [{ id: "p1", qty: 1, price: 250, name: "Grooming" }],
+      discountAmount: 0,
+      discountLabel: "",
+    });
+    mockPrisma.order.create.mockResolvedValue(order({ paymentMethod: "instapay", source: "store" }));
+    mockPrisma.payment.create.mockResolvedValue({ id: "PAY-STORE-1" });
+
+    const res = await request(app).post("/orders").set("x-test-client", "1").send({
+      customerName: "Store Customer",
+      phone: "01000000000",
+      items: [{ id: "p1", qty: 1 }],
+      paymentMethod: "instapay",
+    });
+
+    expect(res.status).toBe(201);
+    const data = mockPrisma.order.create.mock.calls[0][0].data;
+    expect(data).toMatchObject({ paymentStatus: "unpaid", status: "pending", source: "store" });
+    const queued = mockPrisma.paymentVerification.create.mock.calls.at(-1)[0].data;
+    expect(queued).toMatchObject({
+      decision: "submitted",
+      source: "store_transfer",
     });
   });
 

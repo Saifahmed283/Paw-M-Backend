@@ -172,12 +172,27 @@ describe("Order creation starts unpaid (no customer-set paid state)", () => {
       .send({ ...validOrderBody, source: "pos", cashReceived: true, cashReceivedAmount: 100 });
     expect(res.status).toBe(201);
     const data = mockPrisma.order.create.mock.calls[0][0].data;
-    expect(data).toMatchObject({ paymentStatus: "paid", status: "pending", source: "pos" });
+    expect(data).toMatchObject({ paymentStatus: "paid", status: "completed", source: "pos" });
     expect(data.paidAt).toBeInstanceOf(Date);
     expect(mockPrisma.paymentVerification.create.mock.calls[0][0].data).toMatchObject({
       source: "cash_reception", decision: "approved", reviewerId: 1, amount: 100,
     });
     expect(logAudit).toHaveBeenCalledWith("cash_received_pos", "ORD-TEST1", expect.any(String));
+  });
+
+  it("lets POS staff settle Fawry at the till without a review queue", async () => {
+    const res = await request(app)
+      .post("/orders")
+      .set("x-test-staff", "1")
+      .send({ ...validOrderBody, paymentMethod: "fawry", source: "pos" });
+    expect(res.status).toBe(201);
+    const data = mockPrisma.order.create.mock.calls[0][0].data;
+    expect(data).toMatchObject({ paymentStatus: "paid", status: "completed", source: "pos" });
+    expect(data.paidAt).toBeInstanceOf(Date);
+    expect(mockPrisma.paymentVerification.create.mock.calls[0][0].data).toMatchObject({
+      source: "pos_transfer", decision: "approved", amount: 100,
+    });
+    expect(logAudit).toHaveBeenCalledWith("pos_transfer_settled", "ORD-TEST1", expect.any(String));
   });
 
   it("rejects a POS cash attestation on a non-cash order", async () => {
