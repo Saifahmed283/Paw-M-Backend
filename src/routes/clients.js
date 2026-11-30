@@ -8,7 +8,7 @@ import { authenticateUser, requireAdmin, requirePayrollOrAdmin } from "../middle
 import { validate } from "../middleware/validate.js";
 import { createClientSchema, notifyClientSchema, updateClientSchema } from "../schemas/clients.js";
 import { sendMail, buildClientNotifyEmail } from "../lib/email.js";
-import { logAudit } from "../lib/utils.js";
+import { logAudit, todayStr } from "../lib/utils.js";
 
 const router = Router();
 const log = logger.child({ module: "routes/clients" });
@@ -69,7 +69,7 @@ async function buildWalkInClients() {
       where: { clientId: null, kind: { in: ["order", "visit"] } },
       select: {
         id: true, orderId: true, bookingId: true, amount: true, status: true,
-        date: true, title: true, method: true, createdAt: true,
+        date: true, title: true, method: true, kind: true, createdAt: true,
       },
     }),
   ]);
@@ -83,6 +83,10 @@ async function buildWalkInClients() {
         nameAt: 0, phoneAt: 0, emailAt: 0,
         orders: [], bookings: [], payments: [],
         pets: new Set(),
+        // A "visit" is a distinct business day with activity: an appointment,
+        // an order (POS or store), or a visit payment. Booking count alone
+        // left customers with real transactions showing zero visits.
+        visitDays: new Set(),
         lastActivity: null,
       });
     }
@@ -110,6 +114,7 @@ async function buildWalkInClients() {
     setField(group, "fullName", "nameAt", order.customerName, at);
     setField(group, "phone", "phoneAt", order.phone, at);
     setField(group, "email", "emailAt", order.email, at);
+    group.visitDays.add(todayStr(new Date(order.createdAt)));
     group.orders.push(order);
   }
   for (const booking of bookings) {
@@ -121,6 +126,7 @@ async function buildWalkInClients() {
     setField(group, "phone", "phoneAt", booking.phone, at);
     setField(group, "email", "emailAt", booking.email, at);
     if (booking.petName) group.pets.add(booking.petName);
+    if (booking.date) group.visitDays.add(booking.date);
     group.bookings.push(booking);
   }
 
@@ -135,6 +141,9 @@ async function buildWalkInClients() {
     if (!key) continue;
     const group = groups.get(key);
     touch(group, payment.createdAt);
+    if (payment.date && (payment.kind === "visit" || payment.bookingId)) {
+      group.visitDays.add(payment.date);
+    }
     group.payments.push(payment);
   }
 
@@ -153,6 +162,7 @@ async function buildWalkInClients() {
         phone: group.phone,
         email: group.email,
         petsCount: group.pets.size,
+        visitsCount: group.visitDays.size,
         bookingsCount: group.bookings.length,
         ordersCount: group.orders.length,
         totalPaid: money2(paid),
@@ -423,6 +433,17 @@ router.get("/:id", authenticateUser, requirePayrollOrAdmin, async (req, res) => 
     const paidVisit = payments.filter((p) => p.kind === "visit" && p.status === "paid").reduce((s, p) => s + p.amount, 0);
     const outstandingVisit = payments.filter((p) => p.kind === "visit" && p.status !== "paid").reduce((s, p) => s + p.amount, 0);
 
+    // Distinct business days with activity — appointments, orders and visit
+    // payments all count, so a client with a real transaction has visits.
+    const visitDays = new Set();
+    for (const booking of bookings) if (booking.date) visitDays.add(booking.date);
+    for (const order of orders) visitDays.add(todayStr(new Date(order.createdAt)));
+    for (const payment of payments) {
+      if (payment.date && (payment.kind === "visit" || payment.bookingId)) {
+        visitDays.add(payment.date);
+      }
+    }
+
     res.json({
       client,
       pets,
@@ -431,6 +452,7 @@ router.get("/:id", authenticateUser, requirePayrollOrAdmin, async (req, res) => 
       orders,
       payments,
       stats: {
+        visitsCount: visitDays.size,
         bookingsCount: bookings.length,
         completedCount: bookings.filter((b) => b.status === "completed").length,
         paidVisit,

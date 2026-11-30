@@ -62,6 +62,7 @@ describe("Walk-in clients", () => {
       fullName: "Mona A.",
       phone: "010-0123-4567",
       email: "mona@example.test",
+      visitsCount: 3,
       bookingsCount: 1,
       ordersCount: 2,
       petsCount: 1,
@@ -69,6 +70,27 @@ describe("Walk-in clients", () => {
       outstanding: 80,
     });
     expect(client.key).toBe("p:01001234567");
+  });
+
+  it("counts a store-only transaction as a visit day", async () => {
+    mockPrisma.order.findMany.mockResolvedValue([
+      {
+        id: "o3", customerName: "Nadia", phone: "01009999999", email: "",
+        total: 50, status: "completed", paymentStatus: "paid", paymentMethod: "instapay",
+        source: "store", items: [], createdAt: at("18"),
+      },
+    ]);
+    mockPrisma.booking.findMany.mockResolvedValue([]);
+    mockPrisma.payment.findMany.mockResolvedValue([]);
+
+    const res = await request(app).get("/clients/walk-ins");
+    expect(res.status).toBe(200);
+    expect(res.body.data[0]).toMatchObject({
+      fullName: "Nadia",
+      visitsCount: 1,
+      bookingsCount: 0,
+      ordersCount: 1,
+    });
   });
 
   it("returns the full history for one walk-in client", async () => {
