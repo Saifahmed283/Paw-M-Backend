@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { randomBytes } from "node:crypto";
 import { prisma } from "../lib/prisma.js";
-import { logAudit } from "../lib/utils.js";
+import { logAudit, todayStr } from "../lib/utils.js";
 import { logger } from "../lib/logger.js";
 import { parsePagination, paginatedResponse } from "../lib/pagination.js";
 import {
@@ -42,6 +42,54 @@ async function uniqueVerifyCode() {
   }
   return `VRY-${Date.now().toString(36).toUpperCase()}`;
 }
+
+const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Add days to a YYYY-MM-DD clinic-day string. */
+function addDays(dayStr, n) {
+  const d = new Date(`${dayStr}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+/** Whole days from one clinic-day string to another (negative = past). */
+function daysBetween(fromDay, toDay) {
+  const a = new Date(`${fromDay}T00:00:00Z`).getTime();
+  const b = new Date(`${toDay}T00:00:00Z`).getTime();
+  return Math.round((b - a) / 86400000);
+}
+
+const isCare = (item) => (item?.kind ?? "medication") === "care";
+
+/**
+ * Required-for-issue rules. A draft may be incomplete, but an issued
+ * prescription must carry a diagnosis, at least one medication line
+ * (medication + dose + frequency), at least one care-plan item, and a
+ * follow-up date.
+ */
+function validateIssuedPrescription(b) {
+  const items = Array.isArray(b.items) ? b.items : [];
+  const meds = items.filter((i) => !isCare(i));
+  const care = items.filter(isCare);
+
+  if (!String(b.diagnosis ?? "").trim()) return "Diagnosis is required to issue a prescription.";
+  if (!String(b.followUpDate ?? "").trim()) return "Follow-up date is required to issue a prescription.";
+  if (!DATE_RE.test(String(b.followUpDate).trim())) return "Follow-up date must be in YYYY-MM-DD format.";
+  if (meds.length === 0) return "At least one medication line is required.";
+  if (care.length === 0) return "At least one care-plan item is required.";
+  for (const m of meds) {
+    if (!String(m.medication ?? "").trim() || !String(m.dose ?? "").trim() || !String(m.frequency ?? "").trim()) {
+      return "Each medication line needs a medication, dose and frequency.";
+    }
+  }
+  for (const c of care) {
+    if (!String(c.species ?? "").trim() || !String(c.category ?? "").trim() || !String(c.item ?? "").trim()) {
+      return "Each care-plan item needs a species, category and care item.";
+    }
+  }
+  return null;
+}
+
 
 router.get("/", authenticateUser, requireStaff, async (req, res) => {
   try {
@@ -101,6 +149,36 @@ router.get("/verify", async (req, res) => {
   } catch (e) {
     log.error({ err: e }, "failed to verify prescription");
     res.status(500).json({ error: "Failed to verify prescription" });
+  }
+});
+
+// Upcoming follow-ups (staff). The dashboard uses this for the heads-up list;
+// the background job creates the one-day-before bell notification.
+router.get("/follow-ups/upcoming", authenticateUser, requireStaff, async (req, res) => {
+  try {
+    const today = todayStr();
+    const days = Math.min(Math.max(Number(req.query.days) || 7, 1), 60);
+    const horizon = addDays(today, days);
+    const rows = await prisma.prescription.findMany({
+      where: { status: "issued", followUpDate: { gte: today, lte: horizon } },
+      orderBy: [{ followUpDate: "asc" }, { createdAt: "asc" }],
+      select: {
+        id: true,
+        rxNumber: true,
+        followUpDate: true,
+        diagnosis: true,
+        petName: true,
+        petSpecies: true,
+        status: true,
+        pet: { select: { id: true, name: true } },
+        doctor: { select: { id: true, name: true } },
+        client: { select: { id: true, fullName: true, phone: true } },
+      },
+    });
+    res.json(rows.map((r) => ({ ...r, daysUntil: daysBetween(today, r.followUpDate) })));
+  } catch (e) {
+    log.error({ err: e }, "failed to load upcoming follow-ups");
+    res.status(500).json({ error: "Failed to load upcoming follow-ups" });
   }
 });
 
@@ -166,6 +244,10 @@ router.post("/", authenticateUser, requireStaff, validate(createPrescriptionSche
     }
 
     const issued = b.status !== "draft";
+    if (issued) {
+      const invalid = validateIssuedPrescription(b);
+      if (invalid) return res.status(400).json({ error: invalid });
+    }
     const created = await prisma.prescription.create({
       data: {
         rxNumber: await uniqueRxNumber(),
@@ -231,6 +313,15 @@ router.patch("/:id", authenticateUser, requireStaff, validate(updatePrescription
           licenseNumber: doctor?.licenseNumber ?? "",
           signatureImage: doctor?.signatureImage ?? "",
         };
+      }
+    }
+    // Any edit that leaves the prescription issued must keep it complete:
+    // diagnosis, medication lines, care plan and follow-up date.
+    if (b.status !== "void") {
+      const candidate = { ...existing, ...data };
+      if (candidate.status === "issued") {
+        const invalid = validateIssuedPrescription(candidate);
+        if (invalid) return res.status(400).json({ error: invalid });
       }
     }
     const updated = await prisma.prescription.update({ where: { id }, data });

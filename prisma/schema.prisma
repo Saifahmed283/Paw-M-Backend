@@ -548,7 +548,7 @@ model AdminTask {
 model Notification {
   id           String   @id @default(cuid())
 
-  type         String   // payroll | task | system | approval | broadcast
+  type         String   // payroll | task | system | approval | broadcast | follow_up
   title        String
   body         String
   data         Json?    // {payrollRecordId, taskId, amount, ...}
@@ -635,7 +635,7 @@ model Prescription {
   bookingId         String?
   booking           Booking?        @relation(fields: [bookingId], references: [id], onDelete: SetNull)
   diagnosis         String          @default("")
-  items             Json            // [{medication, dose, frequency, route, duration, note}]
+  items             Json            // [{kind: medication|care, medication, dose, frequency, route, duration, note, species, category, item}]
   instructions      String          @default("")
   followUpDate      String          @default("") // YYYY-MM-DD
   status            String          @default("issued") // draft | issued | void

@@ -3,6 +3,7 @@ import { config } from "./config.js";
 import { prisma } from "./lib/prisma.js";
 import { logger } from "./lib/logger.js";
 import { archiveFinishedDayRecords } from "./lib/utils.js";
+import { runFollowUpRemindersSafely } from "./lib/prescription-followups.js";
 
 const log = logger.child({ module: "server" });
 
@@ -35,6 +36,11 @@ archiveFinishedDayRecords()
     }
   })
   .catch((err) => log.error({ err }, "startup archive failed"));
+
+// Heads-up bell one day before an issued prescription's follow-up date.
+// Run once at boot (covers a restart during the reminder window), then hourly.
+runFollowUpRemindersSafely();
+setInterval(runFollowUpRemindersSafely, 60 * 60 * 1000).unref();
 
 const server = app.listen(config.port, () => {
   log.info({ port: config.port, env: config.nodeEnv }, "Paw-M Backend API running");

@@ -1,12 +1,20 @@
 import { z } from "zod";
 
 export const rxItemSchema = z.object({
+  // Care-plan lines also carry the selected care item here for backwards
+  // compatibility with older readers of the stored JSON.
   medication: z.string().min(1).max(200),
   dose: z.string().max(120).optional().default(""),
   frequency: z.string().max(120).optional().default(""),
   route: z.string().max(120).optional().default(""),
   duration: z.string().max(120).optional().default(""),
   note: z.string().max(500).optional().default(""),
+  // Care-plan entries are stored in the same JSON array so no DB migration is
+  // needed. A missing kind is treated as a medication line for older records.
+  kind: z.enum(["medication", "care"]).optional().default("medication"),
+  species: z.string().max(40).optional().default(""),
+  category: z.string().max(80).optional().default(""),
+  item: z.string().max(120).optional().default(""),
 });
 
 export const createPrescriptionSchema = z.object({
