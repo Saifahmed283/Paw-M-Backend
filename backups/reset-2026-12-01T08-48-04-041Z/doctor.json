@@ -1,0 +1,39 @@
+[
+  {
+    "id": "dr-mirna",
+    "name": "Dr. Mirna",
+    "specialization": "Veterinarian",
+    "experience": "10+ years",
+    "rating": 4.9,
+    "days": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "bio": "Experienced veterinarian trusted by hundreds of pet owners across Madinaty. Known for gentle handling, thorough diagnostics and 24/7 post-procedure follow-up.",
+    "initials": "DM",
+    "tags": [
+      "Veterinary Consultation",
+      "Surgery",
+      "Spaying & Neutering",
+      "Dental Care",
+      "Exotics"
+    ],
+    "pets": [
+      "Dog",
+      "Cat",
+      "Bird",
+      "Rabbit",
+      "Reptile"
+    ],
+    "title": "",
+    "licenseNumber": "",
+    "signatureImage": "",
+    "createdAt": "2026-11-17T16:36:18.946Z",
+    "updatedAt": "2026-11-17T16:36:18.946Z"
+  }
+]

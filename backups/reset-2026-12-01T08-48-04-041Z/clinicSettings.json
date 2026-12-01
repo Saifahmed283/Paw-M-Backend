@@ -1,0 +1,60 @@
+[
+  {
+    "id": 1,
+    "name": "Paw Clinic Madinaty",
+    "tagline": "Veterinary care with love, under the care of Dr. Mirna.",
+    "phone": "01210105624",
+    "emergency": "01210105624",
+    "whatsapp": "01210105624",
+    "email": "hello@pawclinicmadinaty.com",
+    "address": "Craft Zoon, Second New Cairo, Cairo Governorate 19519",
+    "currency": "EGP",
+    "instapay": "01210105624",
+    "googlePlacesKey": "",
+    "googlePlacesId": "",
+    "rolePermissions": {
+      "admin": [
+        "overview",
+        "requests",
+        "staff-overview",
+        "payroll",
+        "clients",
+        "reservations",
+        "finance",
+        "doctors",
+        "services",
+        "products",
+        "orders",
+        "reviews",
+        "workdays",
+        "archive",
+        "logs",
+        "settings",
+        "prescriptions",
+        "recruitment"
+      ],
+      "staff": [
+        "notifications",
+        "tasks",
+        "workdays"
+      ],
+      "payroll": [
+        "overview",
+        "requests",
+        "reservations",
+        "payroll",
+        "clients",
+        "finance",
+        "doctors",
+        "services",
+        "products",
+        "orders",
+        "reviews",
+        "workdays",
+        "archive",
+        "prescriptions"
+      ]
+    },
+    "updatedAt": "2026-11-25T09:39:19.095Z"
+  }
+]

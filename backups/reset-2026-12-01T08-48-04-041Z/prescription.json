@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cmwm2udl000011d0sy4x2c0oi",
+    "rxNumber": "RX-20261118-GFTJ",
+    "verifyCode": "2LF9MXSK",
+    "petId": null,
+    "clientId": null,
+    "petName": "Wassim",
+    "petSpecies": "Dog",
+    "petBreed": "",
+    "doctorId": "dr-mirna",
+    "bookingId": null,
+    "diagnosis": "8th virus",
+    "items": [
+      {
+        "dose": "1",
+        "note": "",
+        "route": "",
+        "duration": "",
+        "frequency": "1",
+        "medication": "8 virus"
+      }
+    ],
+    "instructions": "",
+    "followUpDate": "2026-12-01",
+    "status": "draft",
+    "issuedAt": null,
+    "signatureSnapshot": null,
+    "createdAt": "2026-11-18T12:07:57.253Z",
+    "updatedAt": "2026-11-18T12:07:57.253Z"
+  }
+]

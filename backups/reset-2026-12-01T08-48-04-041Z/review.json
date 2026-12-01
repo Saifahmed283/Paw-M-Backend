@@ -1,0 +1,200 @@
+[
+  {
+    "id": "google-mariem-mahmoud",
+    "productId": "clinic",
+    "author": "Mariem Mahmoud",
+    "rating": 5,
+    "comment": "Had such a great experience with Dr. Mirna. She was so kind and patient with my cat, and took her time to check him and explain everything.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.058Z"
+  },
+  {
+    "id": "google-rim-ibrahim",
+    "productId": "clinic",
+    "author": "Rim Ibrahim",
+    "rating": 5,
+    "comment": "The most amazing service and products.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.064Z"
+  },
+  {
+    "id": "google-ahmed-eng",
+    "productId": "clinic",
+    "author": "Ahmed Eng",
+    "rating": 5,
+    "comment": "Very nice new admin. Nice treat and service.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.067Z"
+  },
+  {
+    "id": "google-marina-emad",
+    "productId": "clinic",
+    "author": "Marina Emad",
+    "rating": 5,
+    "comment": "Perfect hospitality for my dog when I was out of my country, and every product I need for my dog is available at their shop.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.071Z"
+  },
+  {
+    "id": "google-nahla-sherif",
+    "productId": "clinic",
+    "author": "Nahla Sherif",
+    "rating": 5,
+    "comment": "My cat had a critical case of bladder blockage and Dr. Mirna was really professional in diagnosing the case and following up with me every day.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.074Z"
+  },
+  {
+    "id": "google-adam-agha",
+    "productId": "clinic",
+    "author": "Adam Agha",
+    "rating": 5,
+    "comment": "Dr. Mirna is very respectful, professional, and experienced. I took my cat for a neutering procedure based on a recommendation from a friend.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.078Z"
+  },
+  {
+    "id": "google-aziz-ali",
+    "productId": "clinic",
+    "author": "Aziz Ali",
+    "rating": 5,
+    "comment": "The clinic is absolutely fantastic, and the doctor is lovely and does a great job.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.081Z"
+  },
+  {
+    "id": "google-nehal-nasef",
+    "productId": "clinic",
+    "author": "Nehal Nasef",
+    "rating": 5,
+    "comment": "My favorite vet and pet clinic. They are professional and I highly recommend them to anyone.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.084Z"
+  },
+  {
+    "id": "google-hatem-el-mandarawi",
+    "productId": "clinic",
+    "author": "Hatem El Mandarawi",
+    "rating": 5,
+    "comment": "Amazing clinic, very professional and extremely caring. After a surgery, the team kept checking in to make sure everything was fine.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.087Z"
+  },
+  {
+    "id": "google-marian-tadros",
+    "productId": "clinic",
+    "author": "Marian Tadros",
+    "rating": 5,
+    "comment": "One of the most comfortable pet clinics I've ever been to. Dr. Mirna is a very skilled doctor.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.090Z"
+  },
+  {
+    "id": "cmwkwzn6d0003yb49p93tukkk",
+    "productId": "prod-senior-dry",
+    "author": "Hannah Doyle",
+    "rating": 5,
+    "comment": "Our 11-year-old terrier loves this food and his coat looks better within three weeks.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.094Z"
+  },
+  {
+    "id": "cmwkwzn6h0004yb4934a6idbh",
+    "productId": "prod-senior-dry",
+    "author": "Marcus Bell",
+    "rating": 4,
+    "comment": "Great quality, the senior blend is very gentle on sensitive stomachs.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.097Z"
+  },
+  {
+    "id": "cmwkwzn6k0005yb49u8nnt2ru",
+    "productId": "prod-cat-salmon",
+    "author": "Aisha Rahman",
+    "rating": 5,
+    "comment": "Our Maine Coon refuses anything else now. Coat is noticeably shinier.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.101Z"
+  },
+  {
+    "id": "cmwkwzn6o0006yb49ob4e4t00",
+    "productId": "prod-cat-salmon",
+    "author": "Theo Marchetti",
+    "rating": 5,
+    "comment": "Both cats love the salmon recipe and no upset tummies at all.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.104Z"
+  },
+  {
+    "id": "cmwkwzn6r0007yb49oi7m33lj",
+    "productId": "prod-duck-treats",
+    "author": "Hannah Doyle",
+    "rating": 5,
+    "comment": "Soft enough to break up for training, and the duck smell isn't overpowering.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.107Z"
+  },
+  {
+    "id": "cmwkwzn6u0008yb49wv1bn9qr",
+    "productId": "prod-duck-treats",
+    "author": "Nina Kowalski",
+    "rating": 4,
+    "comment": "Works perfectly as a high-value reward at the park.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.111Z"
+  },
+  {
+    "id": "cmwkwzn6z0009yb494h4oacan",
+    "productId": "prod-tennis-trio",
+    "author": "Marcus Bell",
+    "rating": 5,
+    "comment": "Survived a month with our chewer. The squeak is still going strong.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.116Z"
+  },
+  {
+    "id": "cmwkwzn74000ayb49t9zz8xq1",
+    "productId": "prod-oatmeal-shampoo",
+    "author": "Aisha Rahman",
+    "rating": 5,
+    "comment": "Vet recommended it for our itchy Shiba and it made a real difference.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.120Z"
+  },
+  {
+    "id": "cmwkwzn78000byb49lfogxhno",
+    "productId": "prod-flea-tick",
+    "author": "Theo Marchetti",
+    "rating": 5,
+    "comment": "No fleas all summer, and the application chart was a nice touch.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.124Z"
+  },
+  {
+    "id": "cmwkwzn7b000cyb49uw0wwhi7",
+    "productId": "prod-memory-bed",
+    "author": "Nina Kowalski",
+    "rating": 5,
+    "comment": "Our senior greyhound finally sleeps through the night on this bed.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.127Z"
+  },
+  {
+    "id": "cmwkwzn7i000eyb49un08i4zr",
+    "productId": "prod-reflective-harness",
+    "author": "Omar Saleh",
+    "rating": 4,
+    "comment": "Solid harness, the reflective strips are great for night walks.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.135Z"
+  },
+  {
+    "id": "cmwkwzn7e000dyb49badpkq19",
+    "productId": "prod-senior-dry",
+    "author": "Lina Farouk",
+    "rating": 5,
+    "comment": "Picked it up at the clinic during a checkup — delivery was quick.",
+    "status": "approved",
+    "createdAt": "2026-11-17T16:36:19.131Z"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 8,
+    "username": "technical-support",
+    "salt": "$2b$12$4/tcFR1xAaeOQhU6NyvISe",
+    "hash": "$2b$12$4/tcFR1xAaeOQhU6NyvISer/HLgrN1TCLCSA16tvn2YavbyodsArG",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-11-23T14:55:55.676Z",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w"
+  },
+  {
+    "id": 13,
+    "username": "oodii_911",
+    "salt": "$2b$12$LwaXU8hXy0Unxz5VqvkFD.",
+    "hash": "$2b$12$LwaXU8hXy0Unxz5VqvkFD.5cTSXAT/VDAlD99V3EVICFTaNehLlaG",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-11-24T15:47:04.338Z",
+    "employeeId": "cmwuvb9xo00081932ugdwssz1"
+  },
+  {
+    "id": 17,
+    "username": "abdo@pawm",
+    "salt": "$2b$12$GVoi4EuaXHVzvICgtmMJ7e",
+    "hash": "$2b$12$GVoi4EuaXHVzvICgtmMJ7eaZBOG5E556/TdfCseCONcdmVJVPxmMK",
+    "role": "staff",
+    "isActive": true,
+    "createdAt": "2026-11-25T09:38:32.343Z",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj"
+  },
+  {
+    "id": 18,
+    "username": "ismail@pawm",
+    "salt": "$2b$12$Db79qwRokoukLU3DpwSKNe",
+    "hash": "$2b$12$Db79qwRokoukLU3DpwSKNeFPlcfbG.m8nMQW8X995nQJdoAq.j6Y.",
+    "role": "staff",
+    "isActive": true,
+    "createdAt": "2026-11-25T09:40:57.529Z",
+    "employeeId": "cmwvxoawk001o2t3398wvbnh0"
+  },
+  {
+    "id": 1,
+    "username": "admin",
+    "salt": "$2b$12$JfGEX4QGNOPQhCcS8sklve",
+    "hash": "$2b$12$JfGEX4QGNOPQhCcS8sklveQlw86l7vDQr9JS2YSWvg4MBSUXEzOgO",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-11-17T16:36:17.967Z",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd"
+  }
+]

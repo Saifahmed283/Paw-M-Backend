@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "cmwuvltar0005cr54ciwtu496",
+    "workSessionId": "cmwuujnuy0002cr2g6ca7p6gn",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 200,
+    "note": "",
+    "createdAt": "2026-11-24T15:55:15.960Z"
+  },
+  {
+    "id": "cmwuvmyx0000ccr54nrzkbpl1",
+    "workSessionId": "cmwuvmj8z0009cr54lb614iaq",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T15:56:09.925Z"
+  },
+  {
+    "id": "cmwuvwdjg000mcr54oi0xdbkf",
+    "workSessionId": "cmwuvqhu7000icr54yrdm9216",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T16:03:28.780Z"
+  },
+  {
+    "id": "cmwuvxlkj000tcr54k4o3kh1p",
+    "workSessionId": "cmwuvxjyc000qcr54ixssytxe",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T16:04:25.843Z"
+  },
+  {
+    "id": "cmwuvxr2j0010cr54rqvh344t",
+    "workSessionId": "cmwuvxp1t000xcr54ipgp6y5h",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T16:04:32.971Z"
+  },
+  {
+    "id": "cmwuvxwdg0017cr54x2xuxqnz",
+    "workSessionId": "cmwuvxupj0014cr54pr1uqmid",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T16:04:39.845Z"
+  },
+  {
+    "id": "cmwux509q001ecr5468ift2zl",
+    "workSessionId": "cmwux4pv0001bcr54ajddzuyv",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 500,
+    "note": "expenses",
+    "createdAt": "2026-11-24T16:38:11.102Z"
+  },
+  {
+    "id": "cmwux9b4l0001crm0wevdai6w",
+    "workSessionId": "cmwux71w0001icr54kdan9d1d",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 300,
+    "note": "",
+    "createdAt": "2026-11-24T16:41:31.795Z"
+  },
+  {
+    "id": "cmwuxdb8b000hcrm0pf3okf9w",
+    "workSessionId": "cmwuxd9yx000ecrm0va8dfnyw",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T16:44:38.555Z"
+  },
+  {
+    "id": "cmwuxdf8t000ocrm0nxba1iut",
+    "workSessionId": "cmwuxddq4000lcrm0l6xnq17m",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T16:44:43.757Z"
+  },
+  {
+    "id": "cmwuxdiwj000vcrm0zzhyfad8",
+    "workSessionId": "cmwuxdhoo000scrm0xug7gcco",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T16:44:48.499Z"
+  },
+  {
+    "id": "cmwuy1lhb0005crvwvj4gplvj",
+    "workSessionId": "cmwuy1jl30002crvwulmq8e0h",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T17:03:31.584Z"
+  },
+  {
+    "id": "cmwuy1phm000ccrvw94cq5kuy",
+    "workSessionId": "cmwuy1o990009crvwz2ycn17w",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T17:03:36.778Z"
+  },
+  {
+    "id": "cmwuy1ta5000jcrvwluxnpjub",
+    "workSessionId": "cmwuy1ryf000gcrvw8xcvk9nq",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T17:03:41.693Z"
+  },
+  {
+    "id": "cmwuze09w000qcrvwy6zbsapa",
+    "workSessionId": "cmwuzdu92000ncrvw3s3eykmz",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 50,
+    "note": "",
+    "createdAt": "2026-11-24T17:41:10.245Z"
+  },
+  {
+    "id": "cmwv06wdz0005crgg0j03nfr5",
+    "workSessionId": "cmwv06tg50002crgg9xmj48l9",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:03:38.232Z"
+  },
+  {
+    "id": "cmwv0737r000ccrggxz005qux",
+    "workSessionId": "cmwv070ta0009crggs0jut8mv",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T18:03:47.079Z"
+  },
+  {
+    "id": "cmwv0798z000jcrggcv3g6brf",
+    "workSessionId": "cmwv0775d000gcrggmbngkib6",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:03:54.900Z"
+  },
+  {
+    "id": "cmwv0anlb000ucrggmxv7be78",
+    "workSessionId": "cmwv0alue000rcrgg4bly7h5j",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:06:33.456Z"
+  },
+  {
+    "id": "cmwv0au4e0011crgghi4614y1",
+    "workSessionId": "cmwv0aruh000ycrgga1lq9wc2",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T18:06:41.919Z"
+  },
+  {
+    "id": "cmwv0azr30018crgg8p961j6x",
+    "workSessionId": "cmwv0ay4u0015crgg4b389za3",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:06:49.215Z"
+  },
+  {
+    "id": "cmwv0kh8o0003xr32d02vr4wd",
+    "workSessionId": "cmwuvc04y000c1932fi8cu5vs",
+    "employeeId": "cmwuvb9xo00081932ugdwssz1",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:14:11.784Z"
+  },
+  {
+    "id": "cmwv0kkea001fcrgggvy10st5",
+    "workSessionId": "cmwv0kimy001ccrgg3lsr848l",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:14:15.874Z"
+  },
+  {
+    "id": "cmwv0kql7001mcrgg0dzom564",
+    "workSessionId": "cmwv0kodz001jcrggrp1kd7h0",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T18:14:23.900Z"
+  },
+  {
+    "id": "cmwv0kwa7001tcrggmbankzj5",
+    "workSessionId": "cmwv0kubh001qcrgg0amjblcl",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:14:31.279Z"
+  },
+  {
+    "id": "cmwv15h5n0005cra42b1w1w93",
+    "workSessionId": "cmwv15ea80002cra4heabbgnj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:30:31.452Z"
+  },
+  {
+    "id": "cmwv15max000ccra4jc9ebor5",
+    "workSessionId": "cmwv15k310009cra4nsm06ofw",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:30:38.121Z"
+  },
+  {
+    "id": "cmwv17l8i000jcra40vtq8284",
+    "workSessionId": "cmwv17j9w000gcra4dj17hm9x",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:32:10.051Z"
+  },
+  {
+    "id": "cmwv17rr9000qcra41nfen26e",
+    "workSessionId": "cmwv17oyv000ncra4y22ubqhw",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:32:18.501Z"
+  },
+  {
+    "id": "cmwv1bc22000xcra4zcmf1wb0",
+    "workSessionId": "cmwv1ba6r000ucra4z7pgbau0",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:35:04.778Z"
+  },
+  {
+    "id": "cmwv1bhyz0014cra40xel6ii0",
+    "workSessionId": "cmwv1bfk50011cra485hpdtfe",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T18:35:12.444Z"
+  },
+  {
+    "id": "cmwv1bpog001bcra48zyt2wg2",
+    "workSessionId": "cmwv1bnrg0018cra4px81e75g",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:35:22.432Z"
+  },
+  {
+    "id": "cmwv1bxye001icra4s1vkwpzu",
+    "workSessionId": "cmwv1bvt6001fcra4rnkp4gly",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:35:33.158Z"
+  },
+  {
+    "id": "cmwv1c3iy001pcra4uvhesafz",
+    "workSessionId": "cmwv1c0u2001mcra4lxqrl40u",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:35:40.378Z"
+  },
+  {
+    "id": "cmwv1e6fq001wcra4dm4ak702",
+    "workSessionId": "cmwv1e471001tcra4jbxzhnql",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:37:17.463Z"
+  },
+  {
+    "id": "cmwv1eb620023cra4e53fu4e1",
+    "workSessionId": "cmwv1e9680020cra466chcun8",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:37:23.594Z"
+  },
+  {
+    "id": "cmwv1ez8h002acra4eif19hqt",
+    "workSessionId": "cmwv1ex0x0027cra44pjxyhie",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:37:54.785Z"
+  },
+  {
+    "id": "cmwv1f4yr002hcra4k8hv4it8",
+    "workSessionId": "cmwv1f3fw002ecra4eckb4m9o",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T18:38:02.212Z"
+  },
+  {
+    "id": "cmwv1famn002ocra4567te0j1",
+    "workSessionId": "cmwv1f8t3002lcra409jkpstf",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:38:09.551Z"
+  },
+  {
+    "id": "cmwv1fh6r002vcra4d8d62ilb",
+    "workSessionId": "cmwv1ffdc002scra4bg3jxtlg",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:38:18.052Z"
+  },
+  {
+    "id": "cmwv1flag0032cra48mal92kq",
+    "workSessionId": "cmwv1fjfx002zcra48u2q0wfj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T18:38:23.369Z"
+  },
+  {
+    "id": "cmwv23liz0005cr5g0do4txkt",
+    "workSessionId": "cmwv23fhs0002cr5gwl9xor8o",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 200,
+    "note": "",
+    "createdAt": "2026-11-24T18:57:03.419Z"
+  },
+  {
+    "id": "cmwv2o2rd0015xr328zeyymts",
+    "workSessionId": "cmwv2mw6b0012xr32x3lls2uw",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 555555,
+    "note": "",
+    "createdAt": "2026-11-24T19:12:58.873Z"
+  },
+  {
+    "id": "cmwv2t2lb0026xr32ycy21cjh",
+    "workSessionId": "cmwv2rxxu0023xr3295w5qaje",
+    "employeeId": "cmwuvb9xo00081932ugdwssz1",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 500,
+    "note": "",
+    "createdAt": "2026-11-24T19:16:51.936Z"
+  },
+  {
+    "id": "cmwv4cszs001tcrj4afk4t8im",
+    "workSessionId": "cmwv4cqc2001qcrj42b78qk75",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:00:12.232Z"
+  },
+  {
+    "id": "cmwv4d16r0020crj4rk02dkgf",
+    "workSessionId": "cmwv4cyc4001xcrj493f4wdi3",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:00:22.852Z"
+  },
+  {
+    "id": "cmwv4d8nt0027crj4059ssccs",
+    "workSessionId": "cmwv4d5wa0024crj4e11cfz1h",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:00:32.537Z"
+  },
+  {
+    "id": "cmwv4dgww002ecrj4rjme9et3",
+    "workSessionId": "cmwv4den3002bcrj46hagbfmo",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:00:43.232Z"
+  },
+  {
+    "id": "cmwv4dmyi002lcrj4sw95msyn",
+    "workSessionId": "cmwv4dk3j002icrj4ebufxncz",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:00:51.066Z"
+  },
+  {
+    "id": "cmwv4fxw4002wcrj4grtg27dg",
+    "workSessionId": "cmwv4fv7k002tcrj486ozv1s6",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:02:38.548Z"
+  },
+  {
+    "id": "cmwv4g4180033crj4rxla63rf",
+    "workSessionId": "cmwv4g1o70030crj4lo73b244",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:02:46.508Z"
+  },
+  {
+    "id": "cmwv4gdvn003acrj4hiaegq5t",
+    "workSessionId": "cmwv4g86v0037crj41yl1539d",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:02:59.267Z"
+  },
+  {
+    "id": "cmwv4go0j003hcrj4k08f5ovm",
+    "workSessionId": "cmwv4glog003ecrj4gironapb",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:03:12.403Z"
+  },
+  {
+    "id": "cmwv4gtuk003ocrj4w5p0swl0",
+    "workSessionId": "cmwv4graj003lcrj4bj6fx42i",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:03:19.964Z"
+  },
+  {
+    "id": "cmwv4j86w003zcrj48a11io5n",
+    "workSessionId": "cmwv4j5cw003wcrj4wdo2jz36",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:05:11.864Z"
+  },
+  {
+    "id": "cmwv4jes20046crj4tt7msd6a",
+    "workSessionId": "cmwv4jcdj0043crj4wcaoa0c7",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:05:20.402Z"
+  },
+  {
+    "id": "cmwv4jmro004dcrj4xdg80k1y",
+    "workSessionId": "cmwv4jkji004acrj4wrt7idws",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:05:30.756Z"
+  },
+  {
+    "id": "cmwv4jy8k004kcrj4ubs7dcyw",
+    "workSessionId": "cmwv4jv1p004hcrj4z797gb13",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:05:45.620Z"
+  },
+  {
+    "id": "cmwv4k3o2004rcrj4t2t6bywh",
+    "workSessionId": "cmwv4k14p004ocrj4wnu4djlt",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:05:52.659Z"
+  },
+  {
+    "id": "cmwv4maur0052crj4mjhwj3w7",
+    "workSessionId": "cmwv4m84t004zcrj4exnyxn6p",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:07:35.284Z"
+  },
+  {
+    "id": "cmwv4mint0059crj43p863slx",
+    "workSessionId": "cmwv4mfs10056crj4lqpf30g8",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:07:45.401Z"
+  },
+  {
+    "id": "cmwv4mrbd005gcrj436z3kvjb",
+    "workSessionId": "cmwv4mohh005dcrj470ut41hj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:07:56.617Z"
+  },
+  {
+    "id": "cmwv4n23t005ncrj4rbtxnodx",
+    "workSessionId": "cmwv4mz1u005kcrj4hrq4zwjk",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:08:10.602Z"
+  },
+  {
+    "id": "cmwv4n8ml005ucrj4t13maajv",
+    "workSessionId": "cmwv4n534005rcrj4nsyiwz91",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:08:19.054Z"
+  },
+  {
+    "id": "cmwv4vscg0065crj4x8120pj0",
+    "workSessionId": "cmwv4vokh0062crj4ls0roaaw",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:14:57.856Z"
+  },
+  {
+    "id": "cmwv4w0jx006ccrj4ggpi51rh",
+    "workSessionId": "cmwv4vy7j0069crj4vo49ol7s",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:15:08.493Z"
+  },
+  {
+    "id": "cmwv4w8a5006jcrj4hg557gzw",
+    "workSessionId": "cmwv4w5rm006gcrj49mldnzf0",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:15:18.510Z"
+  },
+  {
+    "id": "cmwv4wh16006qcrj4pldl8reg",
+    "workSessionId": "cmwv4wexn006ncrj4dhdtt9ee",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:15:29.850Z"
+  },
+  {
+    "id": "cmwv4wmme006xcrj41cht3gc7",
+    "workSessionId": "cmwv4wk3n006ucrj4a7gq3v9i",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:15:37.094Z"
+  },
+  {
+    "id": "cmwv4ywh90078crj4tzfv293x",
+    "workSessionId": "cmwv4ytio0075crj479c5hor0",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:17:23.181Z"
+  },
+  {
+    "id": "cmwv4z2n4007fcrj4hpjqcfzs",
+    "workSessionId": "cmwv4z0mf007ccrj4mde0b8wx",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:17:31.168Z"
+  },
+  {
+    "id": "cmwv4z9ac007mcrj4yhbke97q",
+    "workSessionId": "cmwv4z6vh007jcrj4wcrznkg2",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:17:39.780Z"
+  },
+  {
+    "id": "cmwv4zji9007tcrj45a3lrhop",
+    "workSessionId": "cmwv4zhnd007qcrj4o8xgzcmv",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:17:53.025Z"
+  },
+  {
+    "id": "cmwv4zqkw0080crj4w7a3u1fs",
+    "workSessionId": "cmwv4zo2z007xcrj49cb1i5dd",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:18:02.192Z"
+  },
+  {
+    "id": "cmwv51ysw008bcrj46gvx4p0q",
+    "workSessionId": "cmwv51x1v0088crj4y4c53sm4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:19:46.160Z"
+  },
+  {
+    "id": "cmwv527oo008icrj4eua0ywoj",
+    "workSessionId": "cmwv523g0008fcrj49kr9y0kb",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:19:57.672Z"
+  },
+  {
+    "id": "cmwv52fxz008pcrj4gekd9buo",
+    "workSessionId": "cmwv52csh008mcrj4o9wg1ycd",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:20:08.376Z"
+  },
+  {
+    "id": "cmwv52qhz008wcrj4if2zm902",
+    "workSessionId": "cmwv52o4a008tcrj4mzyi9p60",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:20:22.055Z"
+  },
+  {
+    "id": "cmwv52xmy0093crj4xss0nnqo",
+    "workSessionId": "cmwv52vdr0090crj4tevw208r",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:20:31.306Z"
+  },
+  {
+    "id": "cmwv55ad8009ecrj4w8xv6e60",
+    "workSessionId": "cmwv557xs009bcrj41pnpi0jc",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:22:21.117Z"
+  },
+  {
+    "id": "cmwv55hgu009lcrj4cjw9dt0m",
+    "workSessionId": "cmwv55es7009icrj4nhwyya40",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:22:30.318Z"
+  },
+  {
+    "id": "cmwv55pzj009scrj4j6v4mbxh",
+    "workSessionId": "cmwv55mlg009pcrj4ddtki2st",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:22:41.360Z"
+  },
+  {
+    "id": "cmwv560i6009zcrj4p25v4ni8",
+    "workSessionId": "cmwv55x6h009wcrj4fvf4aclv",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:22:54.991Z"
+  },
+  {
+    "id": "cmwv566no00a6crj40rv2twr4",
+    "workSessionId": "cmwv563bh00a3crj46r2lcjg3",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:23:02.964Z"
+  },
+  {
+    "id": "cmwv5opbp00010e31lfnyua2l",
+    "workSessionId": "cmwueq8aq004pz433dmaq3v1h",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:37:26.965Z"
+  },
+  {
+    "id": "cmwv6cyom000bcrakus98yig6",
+    "workSessionId": "cmwv6cw0q0008crak4ml3k5bk",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:56:18.838Z"
+  },
+  {
+    "id": "cmwv6d80b000icrakuu6bv5i2",
+    "workSessionId": "cmwv6d4w8000fcrakz9yknkkj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:56:30.923Z"
+  },
+  {
+    "id": "cmwv6demw000pcrak6l359owd",
+    "workSessionId": "cmwv6dc0i000mcrakdkfxom06",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:56:39.513Z"
+  },
+  {
+    "id": "cmwv6do26000wcrakip0e54bd",
+    "workSessionId": "cmwv6dllj000tcraknzvpd9ks",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:56:51.726Z"
+  },
+  {
+    "id": "cmwv6dt950013crakag8xdoov",
+    "workSessionId": "cmwv6dqqv0010crak3jc2zik4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:56:58.457Z"
+  },
+  {
+    "id": "cmwv6ga9t001ecrakowxq4oux",
+    "workSessionId": "cmwv6g77n001bcrakxbs00sr4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:58:53.826Z"
+  },
+  {
+    "id": "cmwv6gh7o001lcrakx9nig252",
+    "workSessionId": "cmwv6gf5x001icrak5ylg9wud",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T20:59:02.821Z"
+  },
+  {
+    "id": "cmwv6gohp001scrako61zrqv1",
+    "workSessionId": "cmwv6glt9001pcrakujfyz74w",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:59:12.254Z"
+  },
+  {
+    "id": "cmwv6gyhk001zcrak3ijk628i",
+    "workSessionId": "cmwv6gw5h001wcrakmy56jhq0",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:59:25.208Z"
+  },
+  {
+    "id": "cmwv6h8jw0026crakwxg313th",
+    "workSessionId": "cmwv6h4af0023crak2gjxhpxy",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T20:59:38.252Z"
+  },
+  {
+    "id": "cmwv6jsls002hcrakozue7otk",
+    "workSessionId": "cmwv6jorb002ecrakwz4mnntk",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:01:37.552Z"
+  },
+  {
+    "id": "cmwv6k00v002ocrak73cn1ygo",
+    "workSessionId": "cmwv6jwnl002lcrakbhn8iwq1",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:01:47.167Z"
+  },
+  {
+    "id": "cmwv6k7a5002vcrak8841cpyk",
+    "workSessionId": "cmwv6k57k002scrakouqq5ehr",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:01:56.573Z"
+  },
+  {
+    "id": "cmwv6khuu0032crakqjdlm2xy",
+    "workSessionId": "cmwv6keki002zcrakeql0hjxg",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:02:10.278Z"
+  },
+  {
+    "id": "cmwv6knag0039crakvu88bgsc",
+    "workSessionId": "cmwv6kkql0036crak6tfbq1gd",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:02:17.321Z"
+  },
+  {
+    "id": "cmwv6n3sf003ncrakuzlfb1eb",
+    "workSessionId": "cmwv6n0bd003kcrakbd30dja0",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:04:12.016Z"
+  },
+  {
+    "id": "cmwv6nds6003ucrakrbrlchwa",
+    "workSessionId": "cmwv6n95c003rcrakdoh7yyir",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:04:24.967Z"
+  },
+  {
+    "id": "cmwv6nnnm0041crakdgyljdo2",
+    "workSessionId": "cmwv6niim003ycrakr7jmlzn2",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:04:37.763Z"
+  },
+  {
+    "id": "cmwv6o1yr0048crakekcw9bl8",
+    "workSessionId": "cmwv6nypy0045crakomspmrvi",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:04:56.307Z"
+  },
+  {
+    "id": "cmwv6o8jk004fcrak2ww9amhw",
+    "workSessionId": "cmwv6o4vq004ccrak8ohdhflr",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:05:04.832Z"
+  },
+  {
+    "id": "cmwv78tk2005rcrakh9m5jdws",
+    "workSessionId": "cmwv78pyz005ocrakxjuf8vkj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:21:05.186Z"
+  },
+  {
+    "id": "cmwv791ur005ycrakldurrzlw",
+    "workSessionId": "cmwv78ysa005vcraklia6nu7g",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:21:15.939Z"
+  },
+  {
+    "id": "cmwv798wr0065crakybda8kv3",
+    "workSessionId": "cmwv796al0062craktiqmi8n3",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:21:25.083Z"
+  },
+  {
+    "id": "cmwv79ima006ccrak0bbp17ju",
+    "workSessionId": "cmwv79fhz0069crakdq3qh689",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:21:37.519Z"
+  },
+  {
+    "id": "cmwv79oav006jcrakbsa8kcqu",
+    "workSessionId": "cmwv79lxa006gcrakx79lk020",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:21:45.031Z"
+  },
+  {
+    "id": "cmwv7bux4006ucrakvx49p0r3",
+    "workSessionId": "cmwv7bsyo006rcrakd29u0mqn",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:23:26.921Z"
+  },
+  {
+    "id": "cmwv7c1yb0071crak71jqxk8i",
+    "workSessionId": "cmwv7bz35006ycrak4o6tokb8",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:23:36.035Z"
+  },
+  {
+    "id": "cmwv7c7on0078crakltd51ex3",
+    "workSessionId": "cmwv7c5nv0075crak4k98wfta",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:23:43.463Z"
+  },
+  {
+    "id": "cmwv7cj30007fcraki17zowzw",
+    "workSessionId": "cmwv7cg2k007ccrakt4392amh",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:23:58.236Z"
+  },
+  {
+    "id": "cmwv7coaj007mcrakzhl0zrh8",
+    "workSessionId": "cmwv7clpy007jcrak1rywt6df",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:24:04.987Z"
+  },
+  {
+    "id": "cmwv7fa1l007xcrak8tdf1gas",
+    "workSessionId": "cmwv7f6h6007ucrak54tg5j4d",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:26:06.489Z"
+  },
+  {
+    "id": "cmwv7fj1e0084crakf0v39tw9",
+    "workSessionId": "cmwv7fflf0081crakngi32zja",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:26:18.147Z"
+  },
+  {
+    "id": "cmwv7fu6y008bcrakn9n5i11b",
+    "workSessionId": "cmwv7fqr70088crak5neu4w9e",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:26:32.602Z"
+  },
+  {
+    "id": "cmwv7g53v008icrakrl2iokeh",
+    "workSessionId": "cmwv7g26v008fcrak1k3bjbvv",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:26:46.747Z"
+  },
+  {
+    "id": "cmwv7gb1j008pcrak240xclbr",
+    "workSessionId": "cmwv7g8gu008mcrakf8x8nlp1",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:26:54.439Z"
+  },
+  {
+    "id": "cmwv7j1zu0093crakdwkqvxg3",
+    "workSessionId": "cmwv7iz4z0090crak8wfwzv3i",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:29:02.682Z"
+  },
+  {
+    "id": "cmwv7ja62009acrakz8cujcen",
+    "workSessionId": "cmwv7j6p30097crakz5covxjn",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:29:13.274Z"
+  },
+  {
+    "id": "cmwv7k4pl009lcrakwbph5vsc",
+    "workSessionId": "cmwv7jywx009icrakhgpdzhl8",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:29:52.857Z"
+  },
+  {
+    "id": "cmwv7kfrk009scrakcrcokfmy",
+    "workSessionId": "cmwv7k8o8009pcrakinml7s34",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:30:07.184Z"
+  },
+  {
+    "id": "cmwv7t2g100a3crakflcmrfpg",
+    "workSessionId": "cmwv7sxvj00a0crakyuvftz66",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:36:49.825Z"
+  },
+  {
+    "id": "cmwv7tcwn00aacrakol9mpe51",
+    "workSessionId": "cmwv7t93j00a7crakuj1z9oe2",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:37:03.383Z"
+  },
+  {
+    "id": "cmwv7vbi000aicrakl66g6ecj",
+    "workSessionId": "cmwv7v7wm00afcrakaqi5bazj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:38:34.736Z"
+  },
+  {
+    "id": "cmwv82tss0006crzsb3sdxm0c",
+    "workSessionId": "cmwv82qcy0003crzs07jpxecv",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:44:25.181Z"
+  },
+  {
+    "id": "cmwv833tb000dcrzs5u2b1t56",
+    "workSessionId": "cmwv830jy000acrzsmzcq4lua",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:44:38.159Z"
+  },
+  {
+    "id": "cmwv83auo000kcrzsa6andnsc",
+    "workSessionId": "cmwv838a3000hcrzsocab60uh",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:44:47.280Z"
+  },
+  {
+    "id": "cmwv83n3w000rcrzsbb4usbiu",
+    "workSessionId": "cmwv83ji7000ocrzsozbuvrmq",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:45:03.164Z"
+  },
+  {
+    "id": "cmwv83tzg000ycrzsg7pbd8a0",
+    "workSessionId": "cmwv83q34000vcrzsnsn50yfd",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:45:12.077Z"
+  },
+  {
+    "id": "cmwv8a5m9001ecrzs08x49bto",
+    "workSessionId": "cmwv8a2ts001bcrzs3u48nywm",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:50:07.089Z"
+  },
+  {
+    "id": "cmwv8accq001lcrzs7o0zw717",
+    "workSessionId": "cmwv8aa5c001icrzsefgehxsp",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:50:15.819Z"
+  },
+  {
+    "id": "cmwv8ak8j001scrzsuf0jnhko",
+    "workSessionId": "cmwv8ahic001pcrzsy9fvl58p",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:50:26.035Z"
+  },
+  {
+    "id": "cmwv8avi9001zcrzsvqihbcsn",
+    "workSessionId": "cmwv8at26001wcrzsihsl10i0",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:50:40.641Z"
+  },
+  {
+    "id": "cmwv8b08h0026crzsox63ft7n",
+    "workSessionId": "cmwv8aybr0023crzsu8kuevw7",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:50:46.769Z"
+  },
+  {
+    "id": "cmwv8dl66002hcrzsr35vcyi8",
+    "workSessionId": "cmwv8djux002ecrzsu20ylgz4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:52:47.214Z"
+  },
+  {
+    "id": "cmwv8dpib002ocrzs343im2g3",
+    "workSessionId": "cmwv8do0a002lcrzsadcj5ya9",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:52:52.835Z"
+  },
+  {
+    "id": "cmwv8dtu9002vcrzs64vl28gw",
+    "workSessionId": "cmwv8dsl7002scrzsqejihop5",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:52:58.449Z"
+  },
+  {
+    "id": "cmwv8dzlr0032crzsdk5vjkn7",
+    "workSessionId": "cmwv8dy1f002zcrzs0657m4to",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:53:05.920Z"
+  },
+  {
+    "id": "cmwv8e3jc0039crzslphfe0cu",
+    "workSessionId": "cmwv8e1ir0036crzsgou6qy8o",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:53:11.016Z"
+  },
+  {
+    "id": "cmwv8g9db003kcrzsn0mfn0o2",
+    "workSessionId": "cmwv8g79s003hcrzs5wc0owih",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:54:51.887Z"
+  },
+  {
+    "id": "cmwv8gfbg003rcrzsok0d7sme",
+    "workSessionId": "cmwv8gd8k003ocrzsohtvqt87",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T21:54:59.596Z"
+  },
+  {
+    "id": "cmwv8gl00003ycrzsvo7jbsxp",
+    "workSessionId": "cmwv8giwt003vcrzs2cvvi6g7",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:55:06.961Z"
+  },
+  {
+    "id": "cmwv8gt310045crzsvsg2vdov",
+    "workSessionId": "cmwv8gr3v0042crzslqhc39sh",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:55:17.438Z"
+  },
+  {
+    "id": "cmwv8gy2e004ccrzsvyawje64",
+    "workSessionId": "cmwv8gvs30049crzsfasf8qlm",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-24",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T21:55:23.894Z"
+  },
+  {
+    "id": "cmwv9tk3a0008cr94klkhf0es",
+    "workSessionId": "cmwv9tivz0005cr94nmchatj0",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:33:11.926Z"
+  },
+  {
+    "id": "cmwv9tnu6000fcr94177zmfx1",
+    "workSessionId": "cmwv9tmk2000ccr94kz5dhcyp",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T22:33:16.783Z"
+  },
+  {
+    "id": "cmwv9trcn000mcr9403bmuhm6",
+    "workSessionId": "cmwv9tq6m000jcr94qhg9ygbk",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:33:21.335Z"
+  },
+  {
+    "id": "cmwv9u1da000tcr949ct2byq2",
+    "workSessionId": "cmwv9tzhy000qcr94552i8lzm",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:33:34.318Z"
+  },
+  {
+    "id": "cmwv9u5ly0010cr94djrdk1xp",
+    "workSessionId": "cmwv9u42m000xcr94bhr1psyt",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:33:39.814Z"
+  },
+  {
+    "id": "cmwv9wzas001ccr94hlx3siya",
+    "workSessionId": "cmwv9wy6n0019cr947ypzid1o",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:35:51.604Z"
+  },
+  {
+    "id": "cmwv9x2tn001jcr94dlnr75y9",
+    "workSessionId": "cmwv9x1ku001gcr94boz3aq6c",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T22:35:56.171Z"
+  },
+  {
+    "id": "cmwv9x6da001qcr94rewwo1bn",
+    "workSessionId": "cmwv9x5ad001ncr9414lfo955",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:36:00.766Z"
+  },
+  {
+    "id": "cmwv9xg9n001xcr944179wzce",
+    "workSessionId": "cmwv9xek7001ucr94zv9b0xy9",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:36:13.595Z"
+  },
+  {
+    "id": "cmwv9xje70024cr942cu0hdbx",
+    "workSessionId": "cmwv9xhur0021cr945m0zb0cl",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:36:17.647Z"
+  },
+  {
+    "id": "cmwv9zzma002jcr94zwfon2lv",
+    "workSessionId": "cmwv9zxu5002gcr94t6cmp0zo",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:38:11.987Z"
+  },
+  {
+    "id": "cmwva04i6002qcr9424tn6jt1",
+    "workSessionId": "cmwva02la002ncr94p6z2omwd",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T22:38:18.319Z"
+  },
+  {
+    "id": "cmwva07xp002xcr94vpxscqy6",
+    "workSessionId": "cmwva06r2002ucr94kq10nzjv",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:38:22.765Z"
+  },
+  {
+    "id": "cmwva0lri0034cr94l1q9qy88",
+    "workSessionId": "cmwva0h410031cr94xttw67vr",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:38:40.687Z"
+  },
+  {
+    "id": "cmwva0r8s003bcr94p0zozxhb",
+    "workSessionId": "cmwva0opl0038cr94xd6tp1gu",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:38:47.788Z"
+  },
+  {
+    "id": "cmwva4kla003tcr94g99wluif",
+    "workSessionId": "cmwva4imx003qcr94t45iotin",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:41:45.790Z"
+  },
+  {
+    "id": "cmwva4qfy0040cr94nnyrauk0",
+    "workSessionId": "cmwva4nxs003xcr948dlcuxnc",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T22:41:53.374Z"
+  },
+  {
+    "id": "cmwva4vv90047cr94tg0wd9ty",
+    "workSessionId": "cmwva4u6l0044cr94r88v68jq",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:42:00.405Z"
+  },
+  {
+    "id": "cmwva585h004ecr941n43kbr5",
+    "workSessionId": "cmwva55qd004bcr94rz8tzgxc",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:42:16.325Z"
+  },
+  {
+    "id": "cmwva5c71004lcr94f8jl2b1v",
+    "workSessionId": "cmwva5a19004icr94z35ehnuj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:42:21.565Z"
+  },
+  {
+    "id": "cmwvaopq0006acr9426h91a6n",
+    "workSessionId": "cmwvaonpa0067cr944a0q4crw",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T22:57:25.560Z"
+  },
+  {
+    "id": "cmwvbcrrb0004crykyf4v9dbo",
+    "workSessionId": "cmwvbcq200001cryktmiip6n3",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:16:07.943Z"
+  },
+  {
+    "id": "cmwvbcvb1000bcryk25sc96m1",
+    "workSessionId": "cmwvbcu3k0008cryk3u82cuip",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:16:12.541Z"
+  },
+  {
+    "id": "cmwvbczuw000icrykuwvegf8m",
+    "workSessionId": "cmwvbcydr000fcryk1nluxjy8",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:16:18.440Z"
+  },
+  {
+    "id": "cmwvbd4ha000pcrykpemjovpj",
+    "workSessionId": "cmwvbd3cz000mcrykgvx0nhqk",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:16:24.430Z"
+  },
+  {
+    "id": "cmwvbd8g4000wcryku2v3k5wi",
+    "workSessionId": "cmwvbd6of000tcrykjrfqug72",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:16:29.573Z"
+  },
+  {
+    "id": "cmwvbfeve001ncryks2y2l5zt",
+    "workSessionId": "cmwvbfdqf001kcrykwnf16lbr",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:18:11.211Z"
+  },
+  {
+    "id": "cmwvbfib2001ucryk8qpfq0ul",
+    "workSessionId": "cmwvbfh66001rcryksdqksrgk",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:18:15.663Z"
+  },
+  {
+    "id": "cmwvbfmov0021crykhhyby9sy",
+    "workSessionId": "cmwvbfky8001ycryk1hkrphpw",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:18:21.343Z"
+  },
+  {
+    "id": "cmwvbfrvt0028crykl2oxqjcp",
+    "workSessionId": "cmwvbfqs90025crykydy3lu3j",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:18:28.073Z"
+  },
+  {
+    "id": "cmwvbfu4c002fcryk7d6d3hyt",
+    "workSessionId": "cmwvbft0w002ccrykksjgn02f",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:18:30.973Z"
+  },
+  {
+    "id": "cmwvbjqwx0036cryke6zqwlja",
+    "workSessionId": "cmwvbjotp0033crykam624gqr",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:21:33.442Z"
+  },
+  {
+    "id": "cmwvbjw8g003dcryk4vi6jzjv",
+    "workSessionId": "cmwvbjub6003acryk9ee8ww03",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:21:40.336Z"
+  },
+  {
+    "id": "cmwvbk1dz003kcryki8hkkf8w",
+    "workSessionId": "cmwvbjzhh003hcrykmz91xxv3",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:21:47.014Z"
+  },
+  {
+    "id": "cmwvbk94r003rcrykwjdv64a1",
+    "workSessionId": "cmwvbk7g6003ocrykvj8uaej3",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:21:57.052Z"
+  },
+  {
+    "id": "cmwvbkcxp003ycryk8eex58f9",
+    "workSessionId": "cmwvbkatk003vcrykidmkkb4w",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:22:01.982Z"
+  },
+  {
+    "id": "cmwvbo1x8004scrykicr1s3jn",
+    "workSessionId": "cmwvbnz6k004pcrykfksin9g8",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:24:54.332Z"
+  },
+  {
+    "id": "cmwvbo9yh004zcrykirpwillr",
+    "workSessionId": "cmwvbo6lf004wcrykxkllbnpq",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:25:04.745Z"
+  },
+  {
+    "id": "cmwvbohie0056cryk28h84e5p",
+    "workSessionId": "cmwvboemj0053cryk5beyymot",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:25:14.534Z"
+  },
+  {
+    "id": "cmwvbovd3005dcrykp3twveje",
+    "workSessionId": "cmwvborjw005acrykckxgw3cg",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:25:32.487Z"
+  },
+  {
+    "id": "cmwvbp0l3005kcryk3yjs6idl",
+    "workSessionId": "cmwvboxgb005hcrykj2iqzw19",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:25:39.256Z"
+  },
+  {
+    "id": "cmwvbw7kh0005cr54ha30isdp",
+    "workSessionId": "cmwvbw6760002cr54nngxcmzo",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:31:14.897Z"
+  },
+  {
+    "id": "cmwvbwb43000ccr544a1ty8sh",
+    "workSessionId": "cmwvbw9vg0009cr545pkp9lbi",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:31:19.491Z"
+  },
+  {
+    "id": "cmwvbwejq000jcr54kbwa67a3",
+    "workSessionId": "cmwvbwdc3000gcr54qj65b64w",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:31:23.942Z"
+  },
+  {
+    "id": "cmwvbwjqg000qcr54ukw1mzik",
+    "workSessionId": "cmwvbwi5b000ncr54ifzxva0h",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:31:30.664Z"
+  },
+  {
+    "id": "cmwvbwn17000xcr549zg5xac2",
+    "workSessionId": "cmwvbwlbq000ucr5480rohewz",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:31:34.940Z"
+  },
+  {
+    "id": "cmwvbz829001kcr540orspviz",
+    "workSessionId": "cmwvbz6wl001hcr5401zvn7w4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:33:35.506Z"
+  },
+  {
+    "id": "cmwvbzcag001rcr54z5fsaedg",
+    "workSessionId": "cmwvbzais001ocr54g480ccox",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:33:40.984Z"
+  },
+  {
+    "id": "cmwvbzhof001ycr54rw72ts4m",
+    "workSessionId": "cmwvbzfvu001vcr54ihxw0z2c",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:33:47.968Z"
+  },
+  {
+    "id": "cmwvbzmhr0025cr54jpm0a3ms",
+    "workSessionId": "cmwvbzky80022cr54w421qdqg",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:33:54.207Z"
+  },
+  {
+    "id": "cmwvbzp3z002ccr54k3tcvm6m",
+    "workSessionId": "cmwvbzo160029cr54in7t4h9w",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:33:57.599Z"
+  },
+  {
+    "id": "cmwvc1o000033cr54s6s7e8c8",
+    "workSessionId": "cmwvc1ms10030cr54cqlbc8lw",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:35:29.472Z"
+  },
+  {
+    "id": "cmwvc1rcn003acr544jixpwpp",
+    "workSessionId": "cmwvc1q5p0037cr54d20nh92l",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:35:33.816Z"
+  },
+  {
+    "id": "cmwvc1umm003hcr54equp0ozh",
+    "workSessionId": "cmwvc1tjg003ecr54pejz6ei2",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:35:38.062Z"
+  },
+  {
+    "id": "cmwvc1zsh003ocr54vhr3jmb8",
+    "workSessionId": "cmwvc1y6l003lcr54c0d9x2go",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:35:44.754Z"
+  },
+  {
+    "id": "cmwvc23a1003vcr54fdrxik6h",
+    "workSessionId": "cmwvc21l9003scr54ylp0izaj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:35:49.273Z"
+  },
+  {
+    "id": "cmwvc4bhc004pcr5453fm1vbq",
+    "workSessionId": "cmwvc49te004mcr54cuju2oon",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:37:33.216Z"
+  },
+  {
+    "id": "cmwvc4g6t004wcr54ldn4ocat",
+    "workSessionId": "cmwvc4ebr004tcr54cn4bbpq1",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:37:39.318Z"
+  },
+  {
+    "id": "cmwvc4lna0053cr549phy7g0l",
+    "workSessionId": "cmwvc4jb40050cr543fmt31df",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:37:46.390Z"
+  },
+  {
+    "id": "cmwvc4teu005acr54vncugkex",
+    "workSessionId": "cmwvc4r6j0057cr54u7ua623l",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:37:56.454Z"
+  },
+  {
+    "id": "cmwvc4wzo005hcr541yv4x60n",
+    "workSessionId": "cmwvc4ut3005ecr54b0333vw7",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:38:01.093Z"
+  },
+  {
+    "id": "cmwvc9cv00068cr54ohv4hhkc",
+    "workSessionId": "cmwvc9bj00065cr546n6yfysj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:41:28.284Z"
+  },
+  {
+    "id": "cmwvc9gl6006fcr54dy850gy4",
+    "workSessionId": "cmwvc9fe2006ccr54hkybd4ur",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:41:33.114Z"
+  },
+  {
+    "id": "cmwvc9l4s006mcr54ijoazsin",
+    "workSessionId": "cmwvc9jd3006jcr54om21w5xz",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:41:39.004Z"
+  },
+  {
+    "id": "cmwvc9qba006tcr54hla3n8pz",
+    "workSessionId": "cmwvc9p5j006qcr54uytkb44p",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:41:45.718Z"
+  },
+  {
+    "id": "cmwvc9sl00070cr54soaag5qa",
+    "workSessionId": "cmwvc9rhp006xcr54dgcoytl4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:41:48.661Z"
+  },
+  {
+    "id": "cmwvcjz79008wcr549jzi2vaz",
+    "workSessionId": "cmwvcjy0z008tcr54qvnahz8t",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:49:43.797Z"
+  },
+  {
+    "id": "cmwvck2ox0093cr54oz32uxzb",
+    "workSessionId": "cmwvck1gy0090cr54fxc7a3ax",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:49:48.322Z"
+  },
+  {
+    "id": "cmwvck63b009acr54cbe9y1um",
+    "workSessionId": "cmwvck4yk0097cr54k4ryr1p8",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:49:52.727Z"
+  },
+  {
+    "id": "cmwvckb9i009hcr543wcrsthl",
+    "workSessionId": "cmwvck9l9009ecr54uxmff3ow",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:49:59.430Z"
+  },
+  {
+    "id": "cmwvckeky009ocr54d0lszcjg",
+    "workSessionId": "cmwvckdat009lcr542ljzoqgk",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:50:03.730Z"
+  },
+  {
+    "id": "cmwvcnszd00agcr547dcn5xgc",
+    "workSessionId": "cmwvcnrj600adcr54higkjg84",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:52:42.361Z"
+  },
+  {
+    "id": "cmwvcny8300ancr54jj9ivt0f",
+    "workSessionId": "cmwvcnwi100akcr544rhdwwh4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:52:49.156Z"
+  },
+  {
+    "id": "cmwvco2xa00aucr546l0rvv9x",
+    "workSessionId": "cmwvco1dr00arcr54z5bwf1ij",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:52:55.246Z"
+  },
+  {
+    "id": "cmwvcoamv00b1cr54ewu16y7g",
+    "workSessionId": "cmwvco8wn00aycr54fwlh56v6",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:53:05.239Z"
+  },
+  {
+    "id": "cmwvcoera00b8cr540kqzoomn",
+    "workSessionId": "cmwvcoci300b5cr54g1jncgb4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:53:10.582Z"
+  },
+  {
+    "id": "cmwvcrobg00bzcr54hklw6mah",
+    "workSessionId": "cmwvcrmnu00bwcr54v80dvwac",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:55:42.940Z"
+  },
+  {
+    "id": "cmwvcs5ws00ckcr54fhmauzeq",
+    "workSessionId": "cmwvcs3q200chcr54739xaykd",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:56:05.741Z"
+  },
+  {
+    "id": "cmwvcrtes00c6cr542o01je8v",
+    "workSessionId": "cmwvcrrkb00c3cr54nvhizvso",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:55:49.541Z"
+  },
+  {
+    "id": "cmwvcry9800cdcr54ylcybauz",
+    "workSessionId": "cmwvcrwj000cacr54arzb6vst",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:55:55.821Z"
+  },
+  {
+    "id": "cmwvcs9m400crcr544n3paz1t",
+    "workSessionId": "cmwvcs7dv00cocr544myhgmbm",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:56:10.541Z"
+  },
+  {
+    "id": "cmwvcvsxf00dlcr54rxh6midy",
+    "workSessionId": "cmwvcvq9m00dicr54gvmp1swm",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:58:55.539Z"
+  },
+  {
+    "id": "cmwvcvzqi00dscr54nyrog4d8",
+    "workSessionId": "cmwvcvwpl00dpcr54r91he7xn",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-24T23:59:04.363Z"
+  },
+  {
+    "id": "cmwvcw6sq00dzcr54bhzvlpap",
+    "workSessionId": "cmwvcw4am00dwcr54r458p590",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:59:13.514Z"
+  },
+  {
+    "id": "cmwvcwjsw00e6cr54bz3vaiu6",
+    "workSessionId": "cmwvcwg1x00e3cr54axc01qta",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:59:30.369Z"
+  },
+  {
+    "id": "cmwvcwpan00edcr54yjsrxflc",
+    "workSessionId": "cmwvcwm5j00eacr54fx5e1wvv",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-24T23:59:37.487Z"
+  },
+  {
+    "id": "cmwvddu0v000dcruks37bac6l",
+    "workSessionId": "cmwvdds4i000acrukc9nwdvkp",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:12:56.767Z"
+  },
+  {
+    "id": "cmwvddz4i000kcrukn133w56g",
+    "workSessionId": "cmwvddxj4000hcrukzgfwhhg4",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-25T00:13:03.379Z"
+  },
+  {
+    "id": "cmwvde3dz000rcrukvz1jwoqk",
+    "workSessionId": "cmwvde209000ocruk5pkrnbsc",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:13:08.903Z"
+  },
+  {
+    "id": "cmwvdeaj5000ycruk39eqk7kb",
+    "workSessionId": "cmwvde8um000vcrukb1p5qna2",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:13:18.162Z"
+  },
+  {
+    "id": "cmwvdedwd0015crukjuunjwhu",
+    "workSessionId": "cmwvdec860012cruken7wpp9a",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:13:22.526Z"
+  },
+  {
+    "id": "cmwvdgv6q001wcrukorhztoln",
+    "workSessionId": "cmwvdgu0e001tcrukocctnvu8",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:15:18.243Z"
+  },
+  {
+    "id": "cmwvdgzo50023crukmikhydwo",
+    "workSessionId": "cmwvdgxz60020crukiamglm0q",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-25T00:15:24.054Z"
+  },
+  {
+    "id": "cmwvdh2z4002acrukawqahabm",
+    "workSessionId": "cmwvdh1uh0027crukkj9fp8ia",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:15:28.336Z"
+  },
+  {
+    "id": "cmwvdh89b002hcrukeuq6yub1",
+    "workSessionId": "cmwvdh6oa002ecruku39v6z1l",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:15:35.183Z"
+  },
+  {
+    "id": "cmwvdhbcz002ocrukz92sa8dj",
+    "workSessionId": "cmwvdh9r4002lcruktigmih76",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:15:39.203Z"
+  },
+  {
+    "id": "cmwvdjhc6003fcrukxuq5mvgz",
+    "workSessionId": "cmwvdjg4g003ccrukf8feigdf",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:17:20.262Z"
+  },
+  {
+    "id": "cmwvdjkql003mcrukjo6hp08q",
+    "workSessionId": "cmwvdjjkf003jcrukdzsb13v2",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-25T00:17:24.669Z"
+  },
+  {
+    "id": "cmwvdjo94003tcrukeydozdkz",
+    "workSessionId": "cmwvdjn3b003qcrukl0su6i50",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:17:29.224Z"
+  },
+  {
+    "id": "cmwvdjtwd0040crukzu5serrj",
+    "workSessionId": "cmwvdjs4x003xcrukp9dx7wck",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:17:36.541Z"
+  },
+  {
+    "id": "cmwvdjxm20047cruk7vg0dp0m",
+    "workSessionId": "cmwvdjw330044crukcebsfz0e",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:17:41.354Z"
+  },
+  {
+    "id": "cmwvdm8pr0051crukkwf6sewh",
+    "workSessionId": "cmwvdm6fw004ycrukv7yiaslz",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:19:29.055Z"
+  },
+  {
+    "id": "cmwvdmdbc0058cruk7bdiombr",
+    "workSessionId": "cmwvdmbgj0055crukm47p7l71",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": true,
+    "openingAmount": 12.34,
+    "note": "",
+    "createdAt": "2026-11-25T00:19:35.017Z"
+  },
+  {
+    "id": "cmwvdmi2a005fcrukhc534o3g",
+    "workSessionId": "cmwvdmge5005ccrukg1frk3w6",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:19:41.170Z"
+  },
+  {
+    "id": "cmwvdmqm9005mcrukvlh1huy1",
+    "workSessionId": "cmwvdmocy005jcrukqzwuqw6y",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:19:52.257Z"
+  },
+  {
+    "id": "cmwvdmufv005tcruk0pi3dfw0",
+    "workSessionId": "cmwvdms69005qcrukv0491blj",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T00:19:57.212Z"
+  },
+  {
+    "id": "cmwvuyjfb000j2t33t2uzx5vp",
+    "workSessionId": "cmwvqke1i000g2t33aj60x4rb",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T08:24:56.279Z"
+  },
+  {
+    "id": "cmwvxq89q001v2t33d1pw47dx",
+    "workSessionId": "cmwvxq15z001s2t33irrr6ytj",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T09:42:27.422Z"
+  },
+  {
+    "id": "cmww18xfb000yzg32vp4nmkqp",
+    "workSessionId": "cmww18w2o000vzg324mcndjwp",
+    "employeeId": "cmwuvb9xo00081932ugdwssz1",
+    "date": "2026-11-25",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-25T11:20:58.679Z"
+  },
+  {
+    "id": "cmwx6q8od001dzg32wu6knjy5",
+    "workSessionId": "cmwx6q5px001bzg32f4h281zi",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd",
+    "date": "2026-11-26",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-26T06:42:10.670Z"
+  },
+  {
+    "id": "cmwxmtsg2003ezg32ifyrqghl",
+    "workSessionId": "cmwxmtbxb003bzg32eoiqzize",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj",
+    "date": "2026-11-26",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-26T14:12:50.115Z"
+  },
+  {
+    "id": "cmwy18r6a0061zg32cf5qo0zh",
+    "workSessionId": "cmwy0slty005yzg325vpzcsu0",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj",
+    "date": "2026-11-26",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-26T20:56:22.930Z"
+  },
+  {
+    "id": "cmwyq5m19006izg32h2omibv0",
+    "workSessionId": "cmwyq5j7d006gzg32mkoo0vmu",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj",
+    "date": "2026-11-27",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-27T08:33:46.701Z"
+  },
+  {
+    "id": "cmwyrskit006zzg326getdlru",
+    "workSessionId": "cmwyrsfhf006xzg32u98ylc09",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd",
+    "date": "2026-11-27",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-27T09:19:37.445Z"
+  },
+  {
+    "id": "cmx02nmyk00dhzg32libvocve",
+    "workSessionId": "cmx02nk0w00dezg32xu28bylo",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd",
+    "date": "2026-11-28",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-28T07:11:29.276Z"
+  },
+  {
+    "id": "cmx09005v00e8zg32q3z14inb",
+    "workSessionId": "cmx08zv8y00e6zg32owocdp03",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj",
+    "date": "2026-11-28",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-28T10:09:03.955Z"
+  },
+  {
+    "id": "cmx1gtelq00gezg32sc6mokh7",
+    "workSessionId": "cmx1gt8s700gbzg32to8a2wsg",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd",
+    "date": "2026-11-29",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-29T06:35:39.183Z"
+  },
+  {
+    "id": "cmx1maq9500nezg32y57sx9dl",
+    "workSessionId": "cmx1maex400nbzg32j19cb015",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj",
+    "date": "2026-11-29",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-29T09:09:05.514Z"
+  },
+  {
+    "id": "cmx2e1ah600rjzg326xquuuhg",
+    "workSessionId": "cmx2e13rj00rhzg32c81h9dvv",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj",
+    "date": "2026-11-30",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-29T22:05:34.411Z"
+  },
+  {
+    "id": "cmx2xwr5j00skzg32ti7rkvdf",
+    "workSessionId": "cmx2xwocz00sizg327gnsu9z3",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd",
+    "date": "2026-11-30",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-30T07:21:55.063Z"
+  },
+  {
+    "id": "cmx3ueg7l005uv832x96c4xq8",
+    "workSessionId": "cmx3ued9n005nv832ahlr3ino",
+    "employeeId": "cmwvxl6vj001k2t33ftjsa7dj",
+    "date": "2026-12-01",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-11-30T22:31:28.401Z"
+  },
+  {
+    "id": "cmx4djpbl006ov832kpe3fcbm",
+    "workSessionId": "cmx4djn8l006mv832vart139x",
+    "employeeId": "cmwkwzn1l0000yb49ppphl2rd",
+    "date": "2026-12-01",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-12-01T07:27:26.194Z"
+  },
+  {
+    "id": "cmx4ezsl70077v832o012hql5",
+    "workSessionId": "cmx4ezqyx0075v832pxnqziw6",
+    "employeeId": "cmwte1nh30033z433ohwrqw5w",
+    "date": "2026-12-01",
+    "hasDrawer": false,
+    "openingAmount": 0,
+    "note": "",
+    "createdAt": "2026-12-01T08:07:56.539Z"
+  }
+]

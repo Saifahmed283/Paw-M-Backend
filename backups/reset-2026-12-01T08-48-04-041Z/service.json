@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "general-checkup",
+    "icon": "Stethoscope",
+    "title": "Veterinary Consultation & Health Checkup",
+    "description": "Comprehensive physical exams and wellness assessments for all pets.",
+    "price": 300,
+    "createdAt": "2026-11-17T16:36:18.951Z",
+    "updatedAt": "2026-11-17T16:36:18.951Z"
+  },
+  {
+    "slug": "vaccination",
+    "icon": "Syringe",
+    "title": "Vaccinations for Dogs & Cats",
+    "description": "Core and lifestyle vaccination protocols for dogs and cats of all ages.",
+    "price": 400,
+    "createdAt": "2026-11-17T16:36:18.955Z",
+    "updatedAt": "2026-11-17T16:36:18.955Z"
+  },
+  {
+    "slug": "surgery",
+    "icon": "Scissors",
+    "title": "Surgery",
+    "description": "Routine and advanced surgical procedures including soft-tissue and orthopaedic surgery.",
+    "price": 2000,
+    "createdAt": "2026-11-17T16:36:18.958Z",
+    "updatedAt": "2026-11-17T16:36:18.958Z"
+  },
+  {
+    "slug": "spay-neuter",
+    "icon": "Heart",
+    "title": "Spaying & Neutering",
+    "description": "Safe spay and neuter procedures with post-operative care instructions.",
+    "price": 1800,
+    "createdAt": "2026-11-17T16:36:18.961Z",
+    "updatedAt": "2026-11-17T16:36:18.961Z"
+  },
+  {
+    "slug": "dental",
+    "icon": "Sparkles",
+    "title": "Dental Care",
+    "description": "Dental scaling, polishing and extractions under monitored anaesthesia.",
+    "price": 900,
+    "createdAt": "2026-11-17T16:36:18.964Z",
+    "updatedAt": "2026-11-17T16:36:18.964Z"
+  },
+  {
+    "slug": "laboratory",
+    "icon": "FlaskConical",
+    "title": "Laboratory & Blood Tests",
+    "description": "In-house bloodwork and laboratory diagnostics with same-visit results.",
+    "price": 250,
+    "createdAt": "2026-11-17T16:36:18.967Z",
+    "updatedAt": "2026-11-17T16:36:18.967Z"
+  },
+  {
+    "slug": "pharmacy",
+    "icon": "Pill",
+    "title": "Pharmacy",
+    "description": "On-site dispensing with dosage verified against your pet's treatment chart.",
+    "price": 0,
+    "createdAt": "2026-11-17T16:36:18.970Z",
+    "updatedAt": "2026-11-17T16:36:18.970Z"
+  },
+  {
+    "slug": "grooming",
+    "icon": "Bath",
+    "title": "Grooming",
+    "description": "Medicated baths, nail trims and coat care supervised by clinical staff.",
+    "price": 350,
+    "createdAt": "2026-11-17T16:36:18.973Z",
+    "updatedAt": "2026-11-17T16:36:18.973Z"
+  },
+  {
+    "slug": "boarding",
+    "icon": "Home",
+    "title": "Boarding",
+    "description": "Safe and comfortable pet boarding with daily check-ups by our veterinary team.",
+    "price": 250,
+    "createdAt": "2026-11-17T16:36:18.976Z",
+    "updatedAt": "2026-11-17T16:36:18.976Z"
+  },
+  {
+    "slug": "parasite",
+    "icon": "Bug",
+    "title": "Parasite Treatment",
+    "description": "Prevention and treatment for fleas, ticks, worms and other internal parasites.",
+    "price": 200,
+    "createdAt": "2026-11-17T16:36:18.979Z",
+    "updatedAt": "2026-11-17T16:36:18.979Z"
+  },
+  {
+    "slug": "microchip",
+    "icon": "Cpu",
+    "title": "Microchipping",
+    "description": "ISO-standard microchip implantation and national registry registration.",
+    "price": 500,
+    "createdAt": "2026-11-17T16:36:18.982Z",
+    "updatedAt": "2026-11-17T16:36:18.982Z"
+  },
+  {
+    "slug": "exotics",
+    "icon": "Bird",
+    "title": "Birds & Exotic Animals",
+    "description": "Specialised care for birds, rabbits, reptiles and exotic companion species.",
+    "price": 350,
+    "createdAt": "2026-11-17T16:36:18.985Z",
+    "updatedAt": "2026-11-17T16:36:18.985Z"
+  },
+  {
+    "slug": "svc-mx1lk1va",
+    "icon": "Stethoscope",
+    "title": "حلاقه قطط",
+    "description": "",
+    "price": 400,
+    "createdAt": "2026-11-29T08:48:21.009Z",
+    "updatedAt": "2026-11-29T08:48:21.009Z"
+  },
+  {
+    "slug": "svc-mx1lkgs7",
+    "icon": "Stethoscope",
+    "title": "حلاقه كلاب صغيره",
+    "description": "",
+    "price": 450,
+    "createdAt": "2026-11-29T08:48:40.327Z",
+    "updatedAt": "2026-11-29T08:48:40.327Z"
+  },
+  {
+    "slug": "svc-mx1lkscx",
+    "icon": "Stethoscope",
+    "title": "حلاقه كلاب كبيره",
+    "description": "",
+    "price": 500,
+    "createdAt": "2026-11-29T08:48:55.334Z",
+    "updatedAt": "2026-11-29T08:48:55.334Z"
+  },
+  {
+    "slug": "svc-mx2y28y5",
+    "icon": "Stethoscope",
+    "title": "dog",
+    "description": "",
+    "price": 5000,
+    "createdAt": "2026-11-30T07:26:10.811Z",
+    "updatedAt": "2026-11-30T07:26:10.811Z"
+  },
+  {
+    "slug": "svc-mx2y2hly",
+    "icon": "Stethoscope",
+    "title": "cat",
+    "description": "",
+    "price": 5000,
+    "createdAt": "2026-11-30T07:26:22.073Z",
+    "updatedAt": "2026-11-30T07:26:22.073Z"
+  },
+  {
+    "slug": "svc-mx2y3n2v",
+    "icon": "Stethoscope",
+    "title": "birds",
+    "description": "",
+    "price": 600,
+    "createdAt": "2026-11-30T07:27:15.793Z",
+    "updatedAt": "2026-11-30T07:27:15.793Z"
+  }
+]

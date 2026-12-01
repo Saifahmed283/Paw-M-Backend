@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cmwtegg4b003dz433ltpnx2g9",
+    "date": "2026-11-23",
+    "expected": 2540,
+    "counted": 2540,
+    "variance": 0,
+    "countedBy": 8,
+    "note": "",
+    "createdAt": "2026-11-23T15:07:25.979Z"
+  },
+  {
+    "id": "cmwv5ge1c0001crmwvbpovwte",
+    "date": "2026-11-24",
+    "expected": 830,
+    "counted": 0,
+    "variance": -830,
+    "countedBy": 8,
+    "note": "Left at zero per user instruction; real counts begin 2026-11-25",
+    "createdAt": "2026-11-24T20:30:59.086Z"
+  }
+]
