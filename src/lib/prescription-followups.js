@@ -1,6 +1,7 @@
 import { prisma } from "./prisma.js";
 import { logger } from "./logger.js";
 import { todayStr } from "./utils.js";
+import { notifyPushForNotification } from "./web-push.js";
 
 const log = logger.child({ module: "prescription-followups" });
 const NOTIFICATION_TYPE = "follow_up";
@@ -58,7 +59,7 @@ export async function notifyUpcomingPrescriptionFollowUps() {
     if (alreadyNotified.has(key)) continue;
     const patient = rx.pet?.name || rx.petName || "patient";
     const owner = rx.client?.fullName ? ` for ${rx.client.fullName}` : "";
-    await prisma.notification.create({
+    const notification = await prisma.notification.create({
       data: {
         type: NOTIFICATION_TYPE,
         title: "Follow-up tomorrow",
@@ -73,6 +74,7 @@ export async function notifyUpcomingPrescriptionFollowUps() {
         readBy: [],
       },
     });
+    void notifyPushForNotification(notification);
     alreadyNotified.add(key);
     created += 1;
   }
