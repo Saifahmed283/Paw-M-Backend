@@ -41,7 +41,7 @@ router.post("/push/subscribe", authenticateUser, async (req, res) => {
 
 router.delete("/push/subscribe", authenticateUser, async (req, res) => {
   try {
-    const endpoint = req.body?.endpoint;
+    const endpoint = req.query.endpoint;
     if (typeof endpoint !== "string") return res.status(400).json({ error: "Invalid endpoint" });
     await prisma.webPushSubscription.deleteMany({ where: { endpoint, userId: req.user.id } });
     res.json({ success: true });

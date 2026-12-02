@@ -35,13 +35,8 @@
     "pino": "^10.3.1",
     "pino-http": "^11.0.0",
     "prisma": "^6.12.0",
-<<<<<<< HEAD
     "web-push": "^4.0.0",
     "zod": "^4.6.6"
-=======
-    "zod": "^4.6.6",
-    "web-push": "^3.6.7"
->>>>>>> a49851c13f655cd033965e877245bc47c3cbedd7
   },
   "devDependencies": {
     "supertest": "^7.2.2",
