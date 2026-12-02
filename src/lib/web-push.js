@@ -54,9 +54,24 @@ export async function sendPushToUsers(userIds, notification) {
 export async function notifyPushForNotification(notification) {
   try {
     let users = [];
-    if (notification.targetUserId) {
+    if (notification.targetUserId && notification.type === "task") {
       users = await prisma.adminUser.findMany({
-        where: { OR: [{ role: "admin" }, { employeeId: notification.targetUserId }] },
+        where: {
+          OR: [
+            { role: "admin" },
+            { role: "staff", employeeId: notification.targetUserId },
+          ],
+        },
+        select: { id: true },
+      });
+    } else if (notification.targetUserId && notification.type === "payroll") {
+      users = await prisma.adminUser.findMany({
+        where: {
+          OR: [
+            { role: "admin" },
+            { role: "payroll", employeeId: notification.targetUserId },
+          ],
+        },
         select: { id: true },
       });
     } else if (notification.type === "payroll") {
