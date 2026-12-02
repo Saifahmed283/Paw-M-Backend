@@ -30,7 +30,7 @@ export async function sendPushToUsers(userIds, notification) {
     title: "PAW Clinic",
     body: "You have a new clinic update.",
     url: "/dashboard",
-    tag: "paw-clinic-update",
+    tag: `paw-clinic-update-${notification?.id || Date.now()}`,
   });
   let sent = 0;
   await Promise.all(subscriptions.map(async (subscription) => {
