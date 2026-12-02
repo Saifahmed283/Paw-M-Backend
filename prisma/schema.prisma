@@ -147,6 +147,21 @@ model AdminUser {
   cashDrawerCloses     CashDrawerClose[]
   withdrawalsRequested CashWithdrawal[]      @relation("WithdrawalRequester")
   withdrawalsReviewed  CashWithdrawal[]      @relation("WithdrawalReviewer")
+  pushSubscriptions    WebPushSubscription[]
+}
+
+model WebPushSubscription {
+  id        String    @id @default(cuid())
+  userId    Int
+  user      AdminUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  endpoint  String    @unique
+  p256dh    String
+  auth      String
+  userAgent String    @default("")
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  @@index([userId])
 }
 
 model ClientAccount {
