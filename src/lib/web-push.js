@@ -8,8 +8,13 @@ let configured = false;
 function configure() {
   const publicKey = process.env.VAPID_PUBLIC_KEY;
   const privateKey = process.env.VAPID_PRIVATE_KEY;
-  const subject = process.env.VAPID_SUBJECT || "mailto:admin@pawclinic.example";
-  if (!publicKey || !privateKey) return false;
+  const subject = process.env.VAPID_SUBJECT;
+  if (
+    !publicKey ||
+    !privateKey ||
+    !subject ||
+    (!subject.startsWith("mailto:") && !subject.startsWith("https://"))
+  ) return false;
   if (!configured) {
     webpush.setVapidDetails(subject, publicKey, privateKey);
     configured = true;
@@ -18,7 +23,14 @@ function configure() {
 }
 
 export function getVapidPublicKey() {
-  return process.env.VAPID_PUBLIC_KEY || null;
+  const subject = process.env.VAPID_SUBJECT;
+  if (
+    !process.env.VAPID_PUBLIC_KEY ||
+    !process.env.VAPID_PRIVATE_KEY ||
+    !subject ||
+    (!subject.startsWith("mailto:") && !subject.startsWith("https://"))
+  ) return null;
+  return process.env.VAPID_PUBLIC_KEY;
 }
 
 export async function sendPushToUsers(userIds, notification) {
