@@ -3,7 +3,7 @@ import { prisma } from "../lib/prisma.js";
 import { logger } from "../lib/logger.js";
 import { logAudit } from "../lib/utils.js";
 import { resolveEmployeeId } from "../lib/resolve-employee.js";
-import { createBroadcastNotification } from "../lib/notify.js";
+import { notifyPayrollReady } from "../lib/notify.js";
 import { parsePagination, paginatedResponse } from "../lib/pagination.js";
 import {
   authenticateUser,
@@ -438,12 +438,7 @@ router.post(
   async (req, res) => {
     try {
       const { periodStart, periodEnd } = req.validated.body;
-      await createBroadcastNotification(prisma, {
-        type: "payroll",
-        title: "Payroll is ready",
-        body: `Payroll for ${periodStart} – ${periodEnd} is ready for review.`,
-        data: { periodStart, periodEnd },
-      });
+      await notifyPayrollReady({ periodStart, periodEnd });
       logAudit("payroll_notify", "payroll", `Staff notified about ${periodStart}..${periodEnd} by ${req.user.username}`);
       res.json({ ok: true });
     } catch (error) {

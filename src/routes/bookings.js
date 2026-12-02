@@ -6,7 +6,11 @@ import { parsePagination, paginatedResponse } from "../lib/pagination.js";
 import { authenticateUser, requireStaff, optionalClientAuth } from "../middleware/auth.js";
 import { validate } from "../middleware/validate.js";
 import { createBookingSchema, updateBookingStatusSchema, updateBookingClinicalSchema } from "../schemas/bookings.js";
-import { createBroadcastNotification } from "../lib/notify.js";
+import {
+  notifyBookingCreated,
+  notifyBookingConfirmed,
+  notifyBookingCancelled,
+} from "../lib/notify.js";
 import { attributeSaleToActiveSession } from "../services/session-attribution.js";
 
 const router = Router();
@@ -84,12 +88,7 @@ router.post("/", optionalClientAuth, validate(createBookingSchema), async (req, 
         emergency: b.emergency,
       },
     });
-    createBroadcastNotification(prisma, {
-      type: "booking",
-      title: "New booking request",
-      body: `${record.ownerName} booked ${record.petName} with ${record.doctorName} on ${record.date} at ${record.time}.`,
-      data: { bookingId: record.id },
-    }).catch(() => {});
+    notifyBookingCreated({ booking: record }).catch(() => {});
     res.status(201).json(record);
   } catch (e) {
     log.error({ err: e }, "failed to create booking");
@@ -108,6 +107,14 @@ router.patch("/:id/status", authenticateUser, requireStaff, validate(updateBooki
 
     const updated = await prisma.booking.update({ where: { id }, data: { status } });
     logAudit("booking_status", id, `${updated.ownerName}'s booking → ${status}`);
+
+    // Notify staff when an appointment is confirmed or cancelled so the team
+    // can act on the schedule right away.
+    if (status === "confirmed") {
+      notifyBookingConfirmed({ booking: updated }).catch(() => {});
+    } else if (status === "cancelled") {
+      notifyBookingCancelled({ booking: updated }).catch(() => {});
+    }
 
     if (status === "completed") {
       attributeSaleToActiveSession(req, { bookings: 1 }).catch(() => {});

@@ -11,6 +11,12 @@ import {
   rejectTransferSchema,
 } from "../schemas/orders.js";
 import { deleteEvidence, presignEvidence, storeEvidence } from "../services/evidence-store.js";
+import {
+  notifyOrderPaymentConfirmed,
+  notifyOrderProofSubmitted,
+  notifyOrderPaymentApproved,
+  notifyOrderPaymentRejected,
+} from "../lib/notify.js";
 import { canonicalOrderPayment, syncOrderPaymentStatus } from "../services/payment-status.js";
 
 const router = Router();
@@ -155,6 +161,10 @@ export async function confirmCashHandler(req, res) {
 
     logAudit("cash_received", id, `Cash EGP ${result.order.total} received by staff #${req.user.id}${note ? ` — ${note}` : ""}`);
     await sendPaymentEmail(result.order, "success");
+    await notifyOrderPaymentConfirmed({
+      order: result.order,
+      staffId: req.user.id,
+    }).catch(() => {});
     res.json(result.order);
   } catch (err) {
     respondWithError(res, err, "Failed to confirm cash payment");
@@ -216,6 +226,10 @@ export async function transferSubmissionHandler(req, res) {
     }, { timeout: 15000 });
 
     logAudit("transfer_submitted", id, `${verification.method} proof ${body.transferReference} submitted by ${body.senderName}`);
+    await notifyOrderProofSubmitted({
+      order: existing,
+      senderName: body.senderName,
+    }).catch(() => {});
     // Never leak the private object key (or the original base64) to callers.
     res.json({ id: verification.id, decision: verification.decision, createdAt: verification.createdAt });
   } catch (err) {
@@ -341,6 +355,10 @@ router.post("/admin/:verificationId/approve", denyClientSession, authenticateUse
       `Transfer ${bankTransactionReference} approved for ${result.order.customerName} by staff #${req.user.id}`
     );
     await sendPaymentEmail(result.order, "success");
+    await notifyOrderPaymentApproved({
+      order: result.order,
+      bankTransactionReference,
+    }).catch(() => {});
     res.json(result);
   } catch (err) {
     respondWithError(res, err, "Failed to approve transfer");
@@ -375,6 +393,10 @@ router.post("/admin/:verificationId/reject", denyClientSession, authenticateUser
     logAudit("transfer_rejected", verification.orderId, `Transfer rejected by staff #${req.user.id}: ${reason}`);
     const order = await prisma.order.findUnique({ where: { id: verification.orderId } });
     await sendPaymentEmail(order, "failure", reason);
+    await notifyOrderPaymentRejected({
+      order,
+      reason,
+    }).catch(() => {});
     res.json(verification);
   } catch (err) {
     respondWithError(res, err, "Failed to reject transfer");

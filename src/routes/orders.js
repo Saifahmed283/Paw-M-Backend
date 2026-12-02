@@ -18,7 +18,10 @@ import {
 import { createOrderTransactional, restoreStockOnCancel, computeRefundPlan } from "../services/orders.js";
 import { syncOrderPaymentStatus } from "../services/payment-status.js";
 import { confirmCashHandler, transferSubmissionHandler } from "./payment-verification.js";
-import { createBroadcastNotification } from "../lib/notify.js";
+import {
+  notifyOrderCreated,
+  notifyOrderStatusChanged,
+} from "../lib/notify.js";
 import { attributeSaleToActiveSession } from "../services/session-attribution.js";
 
 const router = Router();
@@ -210,12 +213,7 @@ router.post("/", optionalClientOrStaff, validate(createOrderSchema), async (req,
           : `POS ${created.paymentMethod} EGP ${created.total} settled by staff #${req.user.id}`,
       );
     }
-    createBroadcastNotification(prisma, {
-      type: "order",
-      title: "New order received",
-      body: `${created.customerName} placed an order for EGP ${created.total.toLocaleString()}.`,
-      data: { orderId: created.id },
-    }).catch(() => {});
+    notifyOrderCreated({ order: created, source: created.source ?? "store" }).catch(() => {});
 
     // Order-placed mail never claims payment was received: a store checkout is
     // pending until cash is confirmed or a transfer is verified.
@@ -468,6 +466,16 @@ router.patch("/:id/status", authenticateUser, requireStaff, validate(updateOrder
       { timeout: 15000 }
     );
     logAudit("order_status", id, `${existing.customerName}'s order → ${status}`);
+
+    // Notify staff whenever an order's status changes so the team can track
+    // fulfilment (pending → completed / cancelled, etc.).
+    if (status !== existing.status) {
+      notifyOrderStatusChanged({
+        order: existing,
+        previousStatus: existing.status,
+        newStatus: status,
+      }).catch(() => {});
+    }
 
     if (existing.email && status !== existing.status) {
       const { sendMail, buildOrderStatusEmail } = await import("../lib/email.js");
