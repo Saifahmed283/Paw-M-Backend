@@ -7,6 +7,7 @@ import { authenticateUser, requireAdmin, requireStaff } from "../middleware/auth
 import { validate } from "../middleware/validate.js";
 import { parsePagination, paginatedResponse } from "../lib/pagination.js";
 import { createTaskSchema, updateTaskSchema, updateTaskStatusSchema } from "../schemas/tasks.js";
+import { notifyPushForNotification } from "../lib/web-push.js";
 
 const router = Router();
 const log = logger.child({ module: "routes/tasks" });
@@ -22,6 +23,17 @@ router.post("/", authenticateUser, requireAdmin, validate(createTaskSchema), asy
         dueDate: dueDate || null, assignedBy: req.user.username, assignedToId,
       },
     });
+    const notification = await prisma.notification.create({
+      data: {
+        type: "task",
+        title: "New task assigned",
+        body: "A new task has been assigned to you.",
+        data: { taskId: task.id },
+        targetUserId: task.assignedToId,
+        readBy: [],
+      },
+    });
+    void notifyPushForNotification(notification);
     res.status(201).json(task);
   } catch (error) {
     log.error({ err: error }, "failed to create task");
@@ -83,6 +95,19 @@ router.patch("/:id", authenticateUser, requireAdmin, validate(updateTaskSchema),
         updatedAt: new Date(),
       },
     });
+    if (task.assignedToId && task.assignedToId !== existing.assignedToId) {
+      const notification = await prisma.notification.create({
+        data: {
+          type: "task",
+          title: "Task assigned to you",
+          body: "A task has been assigned to you.",
+          data: { taskId: task.id },
+          targetUserId: task.assignedToId,
+          readBy: [],
+        },
+      });
+      void notifyPushForNotification(notification);
+    }
     res.json(task);
   } catch (error) {
     log.error({ err: error }, "failed to update task");
